@@ -8899,6 +8899,7 @@
 [/95xiu.com/]127.0.0.1
 [/95ye.com/]127.0.0.1
 [/95yijing.com/]127.0.0.1
+[/95ykf.com/]127.0.0.1
 [/960123.com/]127.0.0.1
 [/960638.com/]127.0.0.1
 [/96090090.com/]127.0.0.1
@@ -20500,6 +20501,7 @@
 [/chatopera.com/]127.0.0.1
 [/chatppt.com/]127.0.0.1
 [/chatqp.net/]127.0.0.1
+[/chatterflycdn.com/]127.0.0.1
 [/chatvgx.com/]127.0.0.1
 [/chatyygpt.com/]127.0.0.1
 [/chawo.com/]127.0.0.1
@@ -21528,6 +21530,7 @@
 [/chinahosesupply.com/]127.0.0.1
 [/chinahotelgz.com/]127.0.0.1
 [/chinahpa.org/]127.0.0.1
+[/chinahpsy.com/]127.0.0.1
 [/chinahqjjw.com/]127.0.0.1
 [/chinahr.com/]127.0.0.1
 [/chinahrt.com/]127.0.0.1
@@ -65605,6 +65608,7 @@
 [/meiyujt.net/]127.0.0.1
 [/meiyuko.com/]127.0.0.1
 [/meiyuwang.com/]127.0.0.1
+[/meizgd.com/]127.0.0.1
 [/meizhan.com/]127.0.0.1
 [/meizhandian.com/]127.0.0.1
 [/meizhanggui.cc/]127.0.0.1
@@ -75377,7 +75381,9 @@
 [/qifeng-safety.com/]127.0.0.1
 [/qifeng.com/]127.0.0.1
 [/qifenxiao.com/]127.0.0.1
+[/qifu.com/]127.0.0.1
 [/qifu.me/]127.0.0.1
+[/qifu.tech/]127.0.0.1
 [/qifuip.com/]127.0.0.1
 [/qigonggate.com/]127.0.0.1
 [/qigongworld.net/]127.0.0.1
@@ -85817,6 +85823,7 @@
 [/styles-sys.com/]127.0.0.1
 [/stzc.com/]127.0.0.1
 [/stztz.com/]127.0.0.1
+[/stzy.com/]127.0.0.1
 [/stzzx.com/]127.0.0.1
 [/su-jiao.com/]127.0.0.1
 [/su-long.com/]127.0.0.1
@@ -93862,6 +93869,7 @@
 [/viczz.com/]127.0.0.1
 [/vid12060hl.com/]127.0.0.1
 [/viday.org/]127.0.0.1
+[/vidda.tv/]127.0.0.1
 [/videaba.com/]127.0.0.1
 [/videasoft.com/]127.0.0.1
 [/video-study.com/]127.0.0.1

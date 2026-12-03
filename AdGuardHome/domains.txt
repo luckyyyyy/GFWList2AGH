@@ -37300,6 +37300,7 @@
 [/gdolai.com/]127.0.0.1
 [/gdou.com/]127.0.0.1
 [/gdpace.com/]127.0.0.1
+[/gdpass.com/]127.0.0.1
 [/gdpcdz.com/]127.0.0.1
 [/gdpdd.com/]127.0.0.1
 [/gdpengquan.com/]127.0.0.1
@@ -42713,6 +42714,7 @@
 [/gzmpc.com/]127.0.0.1
 [/gzmri.com/]127.0.0.1
 [/gzmstech.com/]127.0.0.1
+[/gzmtr.cc/]127.0.0.1
 [/gzmtr.com/]127.0.0.1
 [/gzmtrticket.com/]127.0.0.1
 [/gzmylike.com/]127.0.0.1
@@ -81983,6 +81985,7 @@
 [/shenzhenjgw.com/]127.0.0.1
 [/shenzhenlianhua.com/]127.0.0.1
 [/shenzhenmakerfaire.com/]127.0.0.1
+[/shenzhenmc.com/]127.0.0.1
 [/shenzhenshouxin.com/]127.0.0.1
 [/shenzhenshuixie.com/]127.0.0.1
 [/shenzhentong.com/]127.0.0.1
@@ -106223,6 +106226,7 @@
 [/yoyokko.com/]127.0.0.1
 [/yoyoogo.com/]127.0.0.1
 [/yoyosc.com/]127.0.0.1
+[/yoyoticket.com/]127.0.0.1
 [/yoyotown.com/]127.0.0.1
 [/yoyou.com/]127.0.0.1
 [/yoytang.com/]127.0.0.1

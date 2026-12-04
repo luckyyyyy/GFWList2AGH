@@ -1799,6 +1799,7 @@
 [/15scsc.com/]127.0.0.1
 [/15sn.com/]127.0.0.1
 [/15tianqi.com/]127.0.0.1
+[/15tqj.com/]127.0.0.1
 [/15tqw.com/]127.0.0.1
 [/15wkd6i45lq3.com/]127.0.0.1
 [/15xdd.com/]127.0.0.1
@@ -10505,6 +10506,7 @@
 [/aibookba.com/]127.0.0.1
 [/aibreeno.com/]127.0.0.1
 [/aibrm.com/]127.0.0.1
+[/aibsd.com/]127.0.0.1
 [/aibwz.asia/]127.0.0.1
 [/aic707.com/]127.0.0.1
 [/aicai.com/]127.0.0.1
@@ -13410,7 +13412,6 @@
 [/axhimalayancc.com/]127.0.0.1
 [/axhub.im/]127.0.0.1
 [/axiang.com/]127.0.0.1
-[/axiba66.com/]127.0.0.1
 [/axilone-shunhua.com/]127.0.0.1
 [/axinsur.com/]127.0.0.1
 [/axisfluid.com/]127.0.0.1
@@ -19969,6 +19970,7 @@
 [/certs-lb.apple.com.akadns.net/]127.0.0.1
 [/certs.apple.com/]127.0.0.1
 [/ces-transaction.com/]127.0.0.1
+[/ces58mzziik1c.com/]127.0.0.1
 [/cese2.com/]127.0.0.1
 [/cesfn.com/]127.0.0.1
 [/cesfutures.com/]127.0.0.1
@@ -43323,6 +43325,7 @@
 [/haishuokj.com/]127.0.0.1
 [/haishuu.com/]127.0.0.1
 [/haita.io/]127.0.0.1
+[/haita.tv/]127.0.0.1
 [/haitaibrowser.com/]127.0.0.1
 [/haitaichina.com/]127.0.0.1
 [/haitakuajing.com/]127.0.0.1
@@ -45036,6 +45039,7 @@
 [/hellogithub.com/]127.0.0.1
 [/hellogitlab.com/]127.0.0.1
 [/helloglobal.com/]127.0.0.1
+[/hellogroup.com/]127.0.0.1
 [/hellogroup.vip/]127.0.0.1
 [/hellogslb.com/]127.0.0.1
 [/hellohuohu.com/]127.0.0.1
@@ -49662,6 +49666,7 @@
 [/hzmeizhuo.com/]127.0.0.1
 [/hzmest.com/]127.0.0.1
 [/hzmetro.com/]127.0.0.1
+[/hzmetro.net/]127.0.0.1
 [/hzmgdj.com/]127.0.0.1
 [/hzmixc.com/]127.0.0.1
 [/hzmkdq.com/]127.0.0.1
@@ -57143,6 +57148,7 @@
 [/jxiaolan.com/]127.0.0.1
 [/jxic.com/]127.0.0.1
 [/jximage.com/]127.0.0.1
+[/jxinplay.com/]127.0.0.1
 [/jxjatv.com/]127.0.0.1
 [/jxjdgy.com/]127.0.0.1
 [/jxjee.com/]127.0.0.1
@@ -66919,6 +66925,7 @@
 [/mocache.com/]127.0.0.1
 [/mocafilm.com/]127.0.0.1
 [/mocartoon.com/]127.0.0.1
+[/mocdn.net/]127.0.0.1
 [/mochafengbao.com/]127.0.0.1
 [/mochateam.com/]127.0.0.1
 [/mochi.website/]127.0.0.1
@@ -70754,6 +70761,7 @@
 [/nswyun.com/]127.0.0.1
 [/nswzs.com/]127.0.0.1
 [/nsxdns.com/]127.0.0.1
+[/nsxdns.net/]127.0.0.1
 [/nsxww.com/]127.0.0.1
 [/nsydt.com/]127.0.0.1
 [/nsynu.com/]127.0.0.1
@@ -78498,6 +78506,7 @@
 [/rotora-china.com/]127.0.0.1
 [/rotorgroup.com/]127.0.0.1
 [/rouding.com/]127.0.0.1
+[/roudns.com/]127.0.0.1
 [/rouexdmv.com/]127.0.0.1
 [/roujiaosuo.com/]127.0.0.1
 [/roukabz.com/]127.0.0.1
@@ -101632,6 +101641,7 @@
 [/xmfunny.com/]127.0.0.1
 [/xmfxgjzx.com/]127.0.0.1
 [/xmgd.com/]127.0.0.1
+[/xmgdjt.net/]127.0.0.1
 [/xmgouemc.com/]127.0.0.1
 [/xmgps.com/]127.0.0.1
 [/xmgsd.com/]127.0.0.1

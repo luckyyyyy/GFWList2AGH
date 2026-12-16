@@ -10081,6 +10081,7 @@
 [/adzhp.cc/]127.0.0.1
 [/adzhp.net/]127.0.0.1
 [/adzhp.site/]127.0.0.1
+[/adzhp.xyz/]127.0.0.1
 [/adznb.com/]127.0.0.1
 [/adzshd.com/]127.0.0.1
 [/ae-inbr.xin/]127.0.0.1
@@ -26060,6 +26061,7 @@
 [/csgjjt.com/]127.0.0.1
 [/csgkjt.com/]127.0.0.1
 [/csgky.net/]127.0.0.1
+[/csgo2.wiki/]127.0.0.1
 [/csgocn.net/]127.0.0.1
 [/csgongshui.com/]127.0.0.1
 [/csgozbt.com/]127.0.0.1
@@ -29673,7 +29675,6 @@
 [/dnscdn004.com/]127.0.0.1
 [/dnsce.com/]127.0.0.1
 [/dnscnc.com/]127.0.0.1
-[/dnscourse.xyz/]127.0.0.1
 [/dnsdaquan.com/]127.0.0.1
 [/dnsddos.com/]127.0.0.1
 [/dnsdizhi.com/]127.0.0.1
@@ -47133,6 +47134,7 @@
 [/hopechart.com/]127.0.0.1
 [/hopecool.com/]127.0.0.1
 [/hopeda.com/]127.0.0.1
+[/hopegoo.com/]127.0.0.1
 [/hopegoocdn.com/]127.0.0.1
 [/hopemedinc.com/]127.0.0.1
 [/hopenoah.com/]127.0.0.1
@@ -48393,7 +48395,6 @@
 [/hubeiyongtai.com/]127.0.0.1
 [/hubeizhengao.com/]127.0.0.1
 [/hubiao168.com/]127.0.0.1
-[/hubiazhi.com/]127.0.0.1
 [/hubing.online/]127.0.0.1
 [/hubpd.com/]127.0.0.1
 [/hubsound.com/]127.0.0.1
@@ -59214,6 +59215,7 @@
 [/kr126.com/]127.0.0.1
 [/krahag.com/]127.0.0.1
 [/krd168.com/]127.0.0.1
+[/krene.com/]127.0.0.1
 [/krenzheng.com/]127.0.0.1
 [/kridol.com/]127.0.0.1
 [/krioqxi.com/]127.0.0.1
@@ -74255,6 +74257,7 @@
 [/prcvalve.com/]127.0.0.1
 [/precision-biotech.com/]127.0.0.1
 [/precision-biz.com/]127.0.0.1
+[/prelookvision.com/]127.0.0.1
 [/preludeid.com/]127.0.0.1
 [/premedglobal.com/]127.0.0.1
 [/presenceall.com/]127.0.0.1
@@ -74765,6 +74768,7 @@
 [/q2ak.com/]127.0.0.1
 [/q2cdn.com/]127.0.0.1
 [/q2d.com/]127.0.0.1
+[/q2yz96cd1c.com/]127.0.0.1
 [/q2zy.com/]127.0.0.1
 [/q38519je8o.world/]127.0.0.1
 [/q49d4486xg.com/]127.0.0.1
@@ -85610,6 +85614,7 @@
 [/sss348499.com/]127.0.0.1
 [/sss437942.com/]127.0.0.1
 [/sss495830.com/]127.0.0.1
+[/sss604efuw.cc/]127.0.0.1
 [/sss604efuw.com/]127.0.0.1
 [/ssscdn.com/]127.0.0.1
 [/sssch.net/]127.0.0.1

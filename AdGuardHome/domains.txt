@@ -1994,6 +1994,7 @@
 [/1718world.com/]127.0.0.1
 [/171tax.com/]127.0.0.1
 [/171win.net/]127.0.0.1
+[/172.com/]127.0.0.1
 [/17207.com/]127.0.0.1
 [/17227877.com/]127.0.0.1
 [/17293879b10261.beer/]127.0.0.1
@@ -4193,7 +4194,6 @@
 [/39hd.com/]127.0.0.1
 [/39health.com/]127.0.0.1
 [/39jks.com/]127.0.0.1
-[/39jz.com/]127.0.0.1
 [/39kan.com/]127.0.0.1
 [/39meitu.com/]127.0.0.1
 [/39mob.com/]127.0.0.1
@@ -5562,6 +5562,7 @@
 [/51yidun.com/]127.0.0.1
 [/51yilu.com/]127.0.0.1
 [/51yip.com/]127.0.0.1
+[/51yipei.com/]127.0.0.1
 [/51ykb.com/]127.0.0.1
 [/51ym.me/]127.0.0.1
 [/51ymxc.com/]127.0.0.1
@@ -8237,6 +8238,7 @@
 [/88c3eaa9f1015.beer/]127.0.0.1
 [/88caijing.com/]127.0.0.1
 [/88cdn.com/]127.0.0.1
+[/88cha.com/]127.0.0.1
 [/88dushu.com/]127.0.0.1
 [/88fang.com/]127.0.0.1
 [/88fe6607b11011.beer/]127.0.0.1
@@ -9850,7 +9852,6 @@
 [/actionsky.com/]127.0.0.1
 [/activate.activation-v2.kaspersky.com/]127.0.0.1
 [/activation-gp.com/]127.0.0.1
-[/activation-v2.geo.kaspersky.com/]127.0.0.1
 [/activation-v2.kaspersky.com/]127.0.0.1
 [/activeclub.net/]127.0.0.1
 [/activepower.net/]127.0.0.1
@@ -10018,6 +10019,10 @@
 [/adqtt.net/]127.0.0.1
 [/adquan.com/]127.0.0.1
 [/adrkwai.com/]127.0.0.1
+[/ads3-normal-hl.zijieapi.com/]127.0.0.1
+[/ads3-normal.zijieapi.com/]127.0.0.1
+[/ads5-normal-hl.zijieapi.com/]127.0.0.1
+[/ads5-normal.zijieapi.com/]127.0.0.1
 [/ads66.com/]127.0.0.1
 [/ads8.com/]127.0.0.1
 [/adsalecdn.com/]127.0.0.1
@@ -10505,7 +10510,6 @@
 [/ai-yuanjing.com/]127.0.0.1
 [/ai.cc/]127.0.0.1
 [/ai.run/]127.0.0.1
-[/ai.zhaomi.cn/]127.0.0.1
 [/ai012.com/]127.0.0.1
 [/ai0513.com/]127.0.0.1
 [/ai257.com/]127.0.0.1
@@ -10886,6 +10890,7 @@
 [/airchinacargo.com/]127.0.0.1
 [/airchinagroup.com/]127.0.0.1
 [/airchinaim.com/]127.0.0.1
+[/airchinalimited.com/]127.0.0.1
 [/airchinamedia.com/]127.0.0.1
 [/aircourses.com/]127.0.0.1
 [/aircx.bid/]127.0.0.1
@@ -11132,9 +11137,7 @@
 [/ajxhgy.com/]127.0.0.1
 [/ajzjfc.com/]127.0.0.1
 [/ajzq.com/]127.0.0.1
-[/ak-d.tripcdn.com/]127.0.0.1
 [/ak-medical.net/]127.0.0.1
-[/ak-v.tripcdn.com/]127.0.0.1
 [/ak.cc/]127.0.0.1
 [/ak0.tw/]127.0.0.1
 [/ak005.com/]127.0.0.1
@@ -11152,6 +11155,7 @@
 [/akamai.com/]127.0.0.1
 [/akashadata.com/]127.0.0.1
 [/akashic.cc/]127.0.0.1
+[/akashop1.akamai.com/]127.0.0.1
 [/akaxin.com/]127.0.0.1
 [/akbchina.com/]127.0.0.1
 [/akbing.com/]127.0.0.1
@@ -11277,6 +11281,7 @@
 [/alibabagroup.com/]127.0.0.1
 [/alibabainno.com/]127.0.0.1
 [/alibabaonline.com/]127.0.0.1
+[/alibabapictures.com/]127.0.0.1
 [/alibabaplanet.com/]127.0.0.1
 [/alibabastars.com/]127.0.0.1
 [/alibabatech.org/]127.0.0.1
@@ -11338,6 +11343,7 @@
 [/alihealth.hk/]127.0.0.1
 [/alihealth.net/]127.0.0.1
 [/alihh.com/]127.0.0.1
+[/alihive.com/]127.0.0.1
 [/alihuahua.com/]127.0.0.1
 [/aliimg.com/]127.0.0.1
 [/aliiotapp.com/]127.0.0.1
@@ -11584,6 +11590,7 @@
 [/allapp.link/]127.0.0.1
 [/allawnfs.com/]127.0.0.1
 [/allawno.com/]127.0.0.1
+[/allawnofs.com/]127.0.0.1
 [/allawntech.com/]127.0.0.1
 [/allbrightlaw.com/]127.0.0.1
 [/allchips.com/]127.0.0.1
@@ -11698,6 +11705,7 @@
 [/amanyi.com/]127.0.0.1
 [/amap-cdn.com/]127.0.0.1
 [/amap.com/]127.0.0.1
+[/amap.net/]127.0.0.1
 [/amapauto.com/]127.0.0.1
 [/amarsoft.com/]127.0.0.1
 [/amassfreight.com/]127.0.0.1
@@ -11753,16 +11761,8 @@
 [/amoe.cc/]127.0.0.1
 [/amonxu.com/]127.0.0.1
 [/amoydxmed.com/]127.0.0.1
-[/amp-api-edge-lb-cn.itunes-apple.com.akadns.net/]127.0.0.1
-[/amp-api-edge-lb.itunes-apple.com.akadns.net/]127.0.0.1
-[/amp-api-edge.apps.apple.com/]127.0.0.1
-[/amp-api-edge.music.apple.com/]127.0.0.1
-[/amp-api-search-edge.apps.apple.com/]127.0.0.1
 [/amp-api-updates.apps.apple.com/]127.0.0.1
-[/amp-api.apps.apple.com/]127.0.0.1
 [/amp-api.media.apple.com/]127.0.0.1
-[/amp-api.music.apple.com/]127.0.0.1
-[/amp-api.podcasts.apple.com/]127.0.0.1
 [/amp-intl.com/]127.0.0.1
 [/ampcn.com/]127.0.0.1
 [/amperobots.com/]127.0.0.1
@@ -12242,8 +12242,6 @@
 [/aochengcdn.com/]127.0.0.1
 [/aocslb.com/]127.0.0.1
 [/aocter.net/]127.0.0.1
-[/aod-ssl.itunes.apple.com/]127.0.0.1
-[/aod.itunes.apple.com/]127.0.0.1
 [/aodabo.tech/]127.0.0.1
 [/aodaliyaqianzheng.com/]127.0.0.1
 [/aodbw.com/]127.0.0.1
@@ -12388,7 +12386,6 @@
 [/apgoview.com/]127.0.0.1
 [/aphidic.com/]127.0.0.1
 [/api-building.fun/]127.0.0.1
-[/api-edge.apps.apple.com/]127.0.0.1
 [/api-expo.com/]127.0.0.1
 [/api-forwards.com/]127.0.0.1
 [/api-m.com/]127.0.0.1
@@ -12410,6 +12407,7 @@
 [/apifoxmock.com/]127.0.0.1
 [/apigateway.info/]127.0.0.1
 [/apigwtencent.com/]127.0.0.1
+[/apilog-web.acfun.cn/]127.0.0.1
 [/apim.work/]127.0.0.1
 [/apimkt.net/]127.0.0.1
 [/apipost.net/]127.0.0.1
@@ -12470,7 +12468,6 @@
 [/app-router.com/]127.0.0.1
 [/app-site-association.cdn-apple.com/]127.0.0.1
 [/app-static.com/]127.0.0.1
-[/app.moegirl.org.cn/]127.0.0.1
 [/app.so/]127.0.0.1
 [/app111.com/]127.0.0.1
 [/app111.org/]127.0.0.1
@@ -12571,7 +12568,6 @@
 [/apptao.com/]127.0.0.1
 [/apptaxi.net/]127.0.0.1
 [/apptrackerlink.com/]127.0.0.1
-[/apptrailers.itunes.apple.com/]127.0.0.1
 [/appubang.com/]127.0.0.1
 [/appublisher.com/]127.0.0.1
 [/appurl.cc/]127.0.0.1
@@ -12662,6 +12658,7 @@
 [/aqzyzx.com/]127.0.0.1
 [/ar-max.com/]127.0.0.1
 [/ar0101.com/]127.0.0.1
+[/arabic.people.com.cn.akadns99.net/]127.0.0.1
 [/aragexpo.com/]127.0.0.1
 [/araldite2014.com/]127.0.0.1
 [/aranya.cc/]127.0.0.1
@@ -12721,6 +12718,7 @@
 [/arkfeng.xyz/]127.0.0.1
 [/arkfwq.com/]127.0.0.1
 [/arkid.cc/]127.0.0.1
+[/arknights.com/]127.0.0.1
 [/arknightsframeassistant.com/]127.0.0.1
 [/arkoo.com/]127.0.0.1
 [/arkrdigital.com/]127.0.0.1
@@ -12965,6 +12963,8 @@
 [/asrmicro.com/]127.0.0.1
 [/assassinscreedcodenamejade.com/]127.0.0.1
 [/assemblydragon.com/]127.0.0.1
+[/assets.razerzone.com/]127.0.0.1
+[/assets2.razerzone.com/]127.0.0.1
 [/assrt.net/]127.0.0.1
 [/assyrb.com/]127.0.0.1
 [/astbbs.com/]127.0.0.1
@@ -13239,6 +13239,7 @@
 [/auxsol.com/]127.0.0.1
 [/auxsolcloud.com/]127.0.0.1
 [/auxtelecom.com/]127.0.0.1
+[/auxwy.com/]127.0.0.1
 [/auxyl.com/]127.0.0.1
 [/auyou.com/]127.0.0.1
 [/av-ic.com/]127.0.0.1
@@ -13253,6 +13254,7 @@
 [/avanzacorp.com/]127.0.0.1
 [/avaryholding.com/]127.0.0.1
 [/avatamveda.com/]127.0.0.1
+[/avatar.razerzone.com/]127.0.0.1
 [/avatarmind.com/]127.0.0.1
 [/avatr.com/]127.0.0.1
 [/avaya.hk/]127.0.0.1
@@ -13477,6 +13479,8 @@
 [/axjx.com/]127.0.0.1
 [/axmro.com/]127.0.0.1
 [/axnsc.com/]127.0.0.1
+[/axon-assets-cdn.razerzone.com/]127.0.0.1
+[/axon-download-cdn.razerzone.com/]127.0.0.1
 [/axq66.com/]127.0.0.1
 [/axqqq.com/]127.0.0.1
 [/axqswm.net/]127.0.0.1
@@ -13773,7 +13777,6 @@
 [/bafangwy.com/]127.0.0.1
 [/baful.net/]127.0.0.1
 [/bag-cdn.itunes-apple.com.akadns.net/]127.0.0.1
-[/bag.itunes.apple.com/]127.0.0.1
 [/bagb2b.com/]127.0.0.1
 [/bagevent.com/]127.0.0.1
 [/bags163.com/]127.0.0.1
@@ -17201,7 +17204,6 @@
 [/bookgew.com/]127.0.0.1
 [/booking001.com/]127.0.0.1
 [/bookingtee.com/]127.0.0.1
-[/bookkeeper.itunes.apple.com/]127.0.0.1
 [/booknest.net/]127.0.0.1
 [/bookof.com/]127.0.0.1
 [/bookqi.com/]127.0.0.1
@@ -17387,7 +17389,10 @@
 [/bpgjuice.net/]127.0.0.1
 [/bpgslbcn.com/]127.0.0.1
 [/bpi-shop.com/]127.0.0.1
+[/bpigagtm.com/]127.0.0.1
 [/bpigagtm.net/]127.0.0.1
+[/bplslb.com/]127.0.0.1
+[/bpltm.com/]127.0.0.1
 [/bpmlt.com/]127.0.0.1
 [/bpmuseum.com/]127.0.0.1
 [/bpqwxsh.com/]127.0.0.1
@@ -18010,12 +18015,17 @@
 [/byte00.net/]127.0.0.1
 [/byte000.com/]127.0.0.1
 [/byte008.com/]127.0.0.1
+[/byte7bw.net/]127.0.0.1
 [/byteac.com/]127.0.0.1
 [/byteacct.com/]127.0.0.1
 [/byteacctimg.com/]127.0.0.1
 [/byteactivity.com/]127.0.0.1
 [/byteactivity11.com/]127.0.0.1
 [/byteactivity12.com/]127.0.0.1
+[/byteactivity13.com/]127.0.0.1
+[/byteactivity14.com/]127.0.0.1
+[/byteactivity15.com/]127.0.0.1
+[/byteactivity16.com/]127.0.0.1
 [/byteadverts.com/]127.0.0.1
 [/byteapi.com/]127.0.0.1
 [/byteapk.com/]127.0.0.1
@@ -18065,6 +18075,7 @@
 [/bytegle.site/]127.0.0.1
 [/bytegle.tech/]127.0.0.1
 [/bytegoofy.com/]127.0.0.1
+[/bytegqpo.net/]127.0.0.1
 [/bytegrowth.com/]127.0.0.1
 [/bytegslb.com/]127.0.0.1
 [/bytehiservice.com/]127.0.0.1
@@ -18076,6 +18087,7 @@
 [/byteinspire.com/]127.0.0.1
 [/byteintl.net/]127.0.0.1
 [/byteisland.com/]127.0.0.1
+[/bytelb.com/]127.0.0.1
 [/bytelb.net/]127.0.0.1
 [/bytelb000.net/]127.0.0.1
 [/bytell.net/]127.0.0.1
@@ -18090,9 +18102,11 @@
 [/byteorge.com/]127.0.0.1
 [/byteox.com/]127.0.0.1
 [/byteplus-api-test.com/]127.0.0.1
+[/byteplusapi-test.com/]127.0.0.1
 [/bytepluses-test.com/]127.0.0.1
 [/bytepluspcs-test.com/]127.0.0.1
 [/bytepoker.fun/]127.0.0.1
+[/byteq5k.com/]127.0.0.1
 [/byteq8u.net/]127.0.0.1
 [/bytertcmedia.com/]127.0.0.1
 [/bytescm.com/]127.0.0.1
@@ -18111,6 +18125,7 @@
 [/bytetstatic.net/]127.0.0.1
 [/byteug.com/]127.0.0.1
 [/bytevalk.com/]127.0.0.1
+[/bytevcloudapi.com/]127.0.0.1
 [/bytevcloudvod.com/]127.0.0.1
 [/bytevdn-boe.com/]127.0.0.1
 [/bytevdn.com/]127.0.0.1
@@ -18119,6 +18134,7 @@
 [/byteww.com/]127.0.0.1
 [/bytexns.com/]127.0.0.1
 [/bytexns.net/]127.0.0.1
+[/bytexopen.com/]127.0.0.1
 [/bytexservice.com/]127.0.0.1
 [/bytezhi.com/]127.0.0.1
 [/bythealthy.com/]127.0.0.1
@@ -18750,7 +18766,6 @@
 [/capsuleshanghai.com/]127.0.0.1
 [/captain-cro.com/]127.0.0.1
 [/captainbi.com/]127.0.0.1
-[/captive.apple.com/]127.0.0.1
 [/capturetheflag.fun/]127.0.0.1
 [/capvision.com/]127.0.0.1
 [/capwhale.com/]127.0.0.1
@@ -19547,7 +19562,6 @@
 [/cdn-build.net/]127.0.0.1
 [/cdn-cba.com/]127.0.0.1
 [/cdn-cdn.net/]127.0.0.1
-[/cdn-cn.apple-mapkit.com/]127.0.0.1
 [/cdn-cn1.apple-mapkit.com/]127.0.0.1
 [/cdn-cn2.apple-mapkit.com/]127.0.0.1
 [/cdn-cn3.apple-mapkit.com/]127.0.0.1
@@ -20031,7 +20045,7 @@
 [/cersign.com/]127.0.0.1
 [/cersp.com/]127.0.0.1
 [/certicn.com/]127.0.0.1
-[/certs-lb.apple.com.akadns.net/]127.0.0.1
+[/certified-timestamp.globalsign.com/]127.0.0.1
 [/certs.apple.com/]127.0.0.1
 [/ces-transaction.com/]127.0.0.1
 [/ces58mzziik1c.com/]127.0.0.1
@@ -20083,6 +20097,7 @@
 [/cfachina.org/]127.0.0.1
 [/cfanlost.com/]127.0.0.1
 [/cfbond.com/]127.0.0.1
+[/cfc108.com/]127.0.0.1
 [/cfc365.com/]127.0.0.1
 [/cfca-c.org/]127.0.0.1
 [/cfcf1958.com/]127.0.0.1
@@ -20556,12 +20571,14 @@
 [/chaseyanyu.net/]127.0.0.1
 [/chashebao.com/]127.0.0.1
 [/chashudi.com/]127.0.0.1
+[/chaspark.com/]127.0.0.1
 [/chat2db-ai.com/]127.0.0.1
 [/chat778.com/]127.0.0.1
 [/chatairc.com/]127.0.0.1
 [/chatanywhere.tech/]127.0.0.1
 [/chatartpro.com/]127.0.0.1
 [/chatdoing.com/]127.0.0.1
+[/chatdrama.net/]127.0.0.1
 [/chateaustarriver.com/]127.0.0.1
 [/chatglm.site/]127.0.0.1
 [/chatgptboke.com/]127.0.0.1
@@ -20571,9 +20588,12 @@
 [/chatnos.com/]127.0.0.1
 [/chatopera.com/]127.0.0.1
 [/chatppt.com/]127.0.0.1
+[/chatqidian.net/]127.0.0.1
 [/chatqp.net/]127.0.0.1
 [/chatterflycdn.com/]127.0.0.1
 [/chatvgx.com/]127.0.0.1
+[/chatwrite.net/]127.0.0.1
+[/chatxiaoxiang.com/]127.0.0.1
 [/chatyygpt.com/]127.0.0.1
 [/chawo.com/]127.0.0.1
 [/chaxinyu.net/]127.0.0.1
@@ -23011,7 +23031,6 @@
 [/cl0579.com/]127.0.0.1
 [/cl1-cdn.origin-apple.com.akadns.net/]127.0.0.1
 [/cl1.apple.com/]127.0.0.1
-[/cl2-cdn.origin-apple.com.akadns.net/]127.0.0.1
 [/cl2-cn.apple.com/]127.0.0.1
 [/cl2.apple.com/]127.0.0.1
 [/cl2.apple.com.edgekey.net.globalredir.akadns.net/]127.0.0.1
@@ -23049,6 +23068,7 @@
 [/claviercn.com/]127.0.0.1
 [/clawchat.com/]127.0.0.1
 [/clawhub-mirror.com/]127.0.0.1
+[/clawhubmirror.com/]127.0.0.1
 [/clayidols.com/]127.0.0.1
 [/clb6.net/]127.0.0.1
 [/clboss.com/]127.0.0.1
@@ -23099,7 +23119,6 @@
 [/clicksun.net/]127.0.0.1
 [/clickwifi.net/]127.0.0.1
 [/clidone.com/]127.0.0.1
-[/client-api.itunes.apple.com/]127.0.0.1
 [/client.amplifi.com/]127.0.0.1
 [/client51.com/]127.0.0.1
 [/clientflow.apple.com/]127.0.0.1
@@ -23389,7 +23408,6 @@
 [/cm233.com/]127.0.0.1
 [/cm3721.com/]127.0.0.1
 [/cm442.com/]127.0.0.1
-[/cma.itunes.apple.com/]127.0.0.1
 [/cmacredit.org/]127.0.0.1
 [/cmakaoj.com/]127.0.0.1
 [/cmanuf.com/]127.0.0.1
@@ -24714,6 +24732,7 @@
 [/collaborateppe.download.prss.microsoft.com/]127.0.0.1
 [/collect-med.com/]127.0.0.1
 [/college-ing.com/]127.0.0.1
+[/college.globalsign.com/]127.0.0.1
 [/collt.org/]127.0.0.1
 [/colly-pink.com/]127.0.0.1
 [/colobu.com/]127.0.0.1
@@ -24776,7 +24795,6 @@
 [/commonpcs-test.com/]127.0.0.1
 [/commonpcs.com/]127.0.0.1
 [/communicatte.com/]127.0.0.1
-[/communities.apple.com/]127.0.0.1
 [/comnergy.com/]127.0.0.1
 [/comocloud.net/]127.0.0.1
 [/compal.com/]127.0.0.1
@@ -24821,7 +24839,6 @@
 [/conew.com/]127.0.0.1
 [/configuration.apple.com/]127.0.0.1
 [/configuration.apple.com.akadns.net/]127.0.0.1
-[/configuration.ls.apple.com/]127.0.0.1
 [/confluxrpc.com/]127.0.0.1
 [/conghua.com/]127.0.0.1
 [/congmiqq.com/]127.0.0.1
@@ -25939,11 +25956,13 @@
 [/critokyo.com/]127.0.0.1
 [/criwashington.com/]127.0.0.1
 [/crjfw.com/]127.0.0.1
-[/crl-lb.apple.com.akadns.net/]127.0.0.1
+[/crl.alphassl.com/]127.0.0.1
 [/crl.apple.com/]127.0.0.1
+[/crl.globalsign.com/]127.0.0.1
 [/crl.globalsign.net/]127.0.0.1
 [/crl.kaspersky.com/]127.0.0.1
 [/crl.pki.goog/]127.0.0.1
+[/crl2.alphassl.com/]127.0.0.1
 [/crlf0710.com/]127.0.0.1
 [/crlg.com/]127.0.0.1
 [/crlintex.com/]127.0.0.1
@@ -26536,7 +26555,6 @@
 [/cueber.com/]127.0.0.1
 [/cuebzzy.com/]127.0.0.1
 [/cuelog.com/]127.0.0.1
-[/cueme-api.quark.cn/]127.0.0.1
 [/cugala.com/]127.0.0.1
 [/cuggw.com/]127.0.0.1
 [/cugroup.com/]127.0.0.1
@@ -27995,11 +28013,6 @@
 [/dbyun.net/]127.0.0.1
 [/dc-cn.com/]127.0.0.1
 [/dc0792.com/]127.0.0.1
-[/dc1-cert.ksn.kaspersky-labs.com/]127.0.0.1
-[/dc1-file.ksn.kaspersky-labs.com/]127.0.0.1
-[/dc1-pp.ksn.kaspersky-labs.com/]127.0.0.1
-[/dc1-st.ksn.kaspersky-labs.com/]127.0.0.1
-[/dc1.ksn.kaspersky-labs.com/]127.0.0.1
 [/dc168cc6a2fe73d3.com/]127.0.0.1
 [/dc625.com/]127.0.0.1
 [/dc8c1b13e8a9a886.com/]127.0.0.1
@@ -28218,6 +28231,8 @@
 [/deadnine.com/]127.0.0.1
 [/deafchina.com/]127.0.0.1
 [/deahu.com/]127.0.0.1
+[/deals-assets-cdn.razerzone.com/]127.0.0.1
+[/deals-images-cdn.razerzone.com/]127.0.0.1
 [/dealsbank.com/]127.0.0.1
 [/dealsmake.com/]127.0.0.1
 [/deansys.com/]127.0.0.1
@@ -28527,10 +28542,17 @@
 [/deweier.com/]127.0.0.1
 [/deweisi.net/]127.0.0.1
 [/dewmobile.net/]127.0.0.1
+[/dewu-inc.com/]127.0.0.1
+[/dewu-inner.com/]127.0.0.1
+[/dewu-inner.net/]127.0.0.1
+[/dewu.co/]127.0.0.1
 [/dewu.com/]127.0.0.1
 [/dewu.net/]127.0.0.1
 [/dewucdn.com/]127.0.0.1
+[/dewuhd.com/]127.0.0.1
+[/dewuhui.com/]127.0.0.1
 [/dewumall.com/]127.0.0.1
+[/dewuyouhui.com/]127.0.0.1
 [/dewx.net/]127.0.0.1
 [/dexejhyxh.com/]127.0.0.1
 [/dexi009.com/]127.0.0.1
@@ -29134,7 +29156,6 @@
 [/dimei88.com/]127.0.0.1
 [/dimeng.vip/]127.0.0.1
 [/dimenspace.com/]127.0.0.1
-[/dimg04.tripcdn.com/]127.0.0.1
 [/dimocap.com/]127.0.0.1
 [/dimolabel.com/]127.0.0.1
 [/dimsmary.tech/]127.0.0.1
@@ -29272,7 +29293,6 @@
 [/discoversources.com/]127.0.0.1
 [/discoveryriflescope.com/]127.0.0.1
 [/discrepancye.com/]127.0.0.1
-[/discussionschinese.apple.com/]127.0.0.1
 [/discuz.chat/]127.0.0.1
 [/discuz.com/]127.0.0.1
 [/discuz.net/]127.0.0.1
@@ -29283,6 +29303,7 @@
 [/disenjn.com/]127.0.0.1
 [/dishang.com/]127.0.0.1
 [/dishen.com/]127.0.0.1
+[/dishu3.com/]127.0.0.1
 [/dishuge.com/]127.0.0.1
 [/dishuizhijia.com/]127.0.0.1
 [/disimy.com/]127.0.0.1
@@ -29484,6 +29505,7 @@
 [/dl.delivery.mp.microsoft.com/]127.0.0.1
 [/dl.google.com/]127.0.0.1
 [/dl.l.google.com/]127.0.0.1
+[/dl.razerzone.com/]127.0.0.1
 [/dl0728.com/]127.0.0.1
 [/dl23zx.com/]127.0.0.1
 [/dl2link.com/]127.0.0.1
@@ -29657,26 +29679,6 @@
 [/dnion.com/]127.0.0.1
 [/dnjd.com/]127.0.0.1
 [/dnjsb.com/]127.0.0.1
-[/dnl-00.geo.kaspersky.com/]127.0.0.1
-[/dnl-01.geo.kaspersky.com/]127.0.0.1
-[/dnl-02.geo.kaspersky.com/]127.0.0.1
-[/dnl-03.geo.kaspersky.com/]127.0.0.1
-[/dnl-04.geo.kaspersky.com/]127.0.0.1
-[/dnl-05.geo.kaspersky.com/]127.0.0.1
-[/dnl-06.geo.kaspersky.com/]127.0.0.1
-[/dnl-07.geo.kaspersky.com/]127.0.0.1
-[/dnl-08.geo.kaspersky.com/]127.0.0.1
-[/dnl-09.geo.kaspersky.com/]127.0.0.1
-[/dnl-10.geo.kaspersky.com/]127.0.0.1
-[/dnl-11.geo.kaspersky.com/]127.0.0.1
-[/dnl-12.geo.kaspersky.com/]127.0.0.1
-[/dnl-13.geo.kaspersky.com/]127.0.0.1
-[/dnl-14.geo.kaspersky.com/]127.0.0.1
-[/dnl-15.geo.kaspersky.com/]127.0.0.1
-[/dnl-16.geo.kaspersky.com/]127.0.0.1
-[/dnl-17.geo.kaspersky.com/]127.0.0.1
-[/dnl-18.geo.kaspersky.com/]127.0.0.1
-[/dnl-19.geo.kaspersky.com/]127.0.0.1
 [/dnmall.com/]127.0.0.1
 [/dnmcn.com/]127.0.0.1
 [/dnnunion.com/]127.0.0.1
@@ -30349,7 +30351,6 @@
 [/download.tensorflow.google.com/]127.0.0.1
 [/download.visualstudio.microsoft.com/]127.0.0.1
 [/download.windowsupdate.com/]127.0.0.1
-[/downloaddispatch.itunes.apple.com/]127.0.0.1
 [/downloads.ltd/]127.0.0.1
 [/downok.com/]127.0.0.1
 [/downos.com/]127.0.0.1
@@ -30678,6 +30679,7 @@
 [/du.biz/]127.0.0.1
 [/du7.com/]127.0.0.1
 [/du8.com/]127.0.0.1
+[/du8.ltd/]127.0.0.1
 [/dualaid.com/]127.0.0.1
 [/dualspace.com/]127.0.0.1
 [/dualspacetech.com/]127.0.0.1
@@ -31010,6 +31012,7 @@
 [/dwgbj.com/]127.0.0.1
 [/dwgszc.com/]127.0.0.1
 [/dwgwatch.com/]127.0.0.1
+[/dwhhd.com/]127.0.0.1
 [/dwhy.net/]127.0.0.1
 [/dwidc.com/]127.0.0.1
 [/dwinput.com/]127.0.0.1
@@ -31933,7 +31936,6 @@
 [/edesson.com/]127.0.0.1
 [/edge-byted.com/]127.0.0.1
 [/edge-cluster-hk-pre.com/]127.0.0.1
-[/edge.geo.kaspersky.com/]127.0.0.1
 [/edge.music-choice-play-chaina1.top.comcast.net/]127.0.0.1
 [/edgeceler.com/]127.0.0.1
 [/edgefn.net/]127.0.0.1
@@ -32580,6 +32582,7 @@
 [/emwan.com/]127.0.0.1
 [/emzexzfp.com/]127.0.0.1
 [/en-micro.com/]127.0.0.1
+[/en.people.cn.akadns99.net/]127.0.0.1
 [/en.tm/]127.0.0.1
 [/en51.com/]127.0.0.1
 [/en5static.com/]127.0.0.1
@@ -32626,7 +32629,6 @@
 [/engeniustec.com/]127.0.0.1
 [/engeyuan.com/]127.0.0.1
 [/engineeringvillage.com/]127.0.0.1
-[/engkoo.com/]127.0.0.1
 [/engley.com/]127.0.0.1
 [/englibrary.com/]127.0.0.1
 [/english163.com/]127.0.0.1
@@ -32704,7 +32706,6 @@
 [/enterdesk.com/]127.0.0.1
 [/enterdesk.net/]127.0.0.1
 [/enthalpy.space/]127.0.0.1
-[/entitlements-edge.itunes.apple.com/]127.0.0.1
 [/entive.com/]127.0.0.1
 [/entstudy.com/]127.0.0.1
 [/enuomachinery.net/]127.0.0.1
@@ -32818,6 +32819,7 @@
 [/epjike.com/]127.0.0.1
 [/epjob88.com/]127.0.0.1
 [/epkey.com/]127.0.0.1
+[/epkipro.globalsign.com/]127.0.0.1
 [/eplove.com/]127.0.0.1
 [/epnnel.com/]127.0.0.1
 [/epoos.com/]127.0.0.1
@@ -33183,6 +33185,7 @@
 [/eueui.com/]127.0.0.1
 [/eufc.org/]127.0.0.1
 [/euforums.com/]127.0.0.1
+[/eufycn.com/]127.0.0.1
 [/euhhob.com/]127.0.0.1
 [/eui.cc/]127.0.0.1
 [/euibe.com/]127.0.0.1
@@ -33503,7 +33506,6 @@
 [/eyingchuang.com/]127.0.0.1
 [/eyingyubao.com/]127.0.0.1
 [/eyiwu.com/]127.0.0.1
-[/eyiyoxz.xyz/]127.0.0.1
 [/eyoodns.com/]127.0.0.1
 [/eyoogo.com/]127.0.0.1
 [/eyosc.com/]127.0.0.1
@@ -34589,6 +34591,7 @@
 [/fengniao.com/]127.0.0.1
 [/fengniaohd.com/]127.0.0.1
 [/fengniaojianzhan.com/]127.0.0.1
+[/fengniaojipei.net/]127.0.0.1
 [/fengniaourl.com/]127.0.0.1
 [/fengone.com/]127.0.0.1
 [/fengpintech.com/]127.0.0.1
@@ -34813,7 +34816,6 @@
 [/fibrlink.net/]127.0.0.1
 [/ficochina.net/]127.0.0.1
 [/ficowshen.com/]127.0.0.1
-[/fides-pol.apple.com/]127.0.0.1
 [/fieldcommunicator.net/]127.0.0.1
 [/fifa666.com/]127.0.0.1
 [/fifaschool.com/]127.0.0.1
@@ -34828,7 +34830,6 @@
 [/filcochina.com/]127.0.0.1
 [/file.hhtv.cc/]127.0.0.1
 [/file.mb.leshantv.net/]127.0.0.1
-[/file.tripcdn.com/]127.0.0.1
 [/filediag.com/]127.0.0.1
 [/filez.com/]127.0.0.1
 [/filfox.info/]127.0.0.1
@@ -35276,6 +35277,7 @@
 [/flxc.net/]127.0.0.1
 [/flxdns.com/]127.0.0.1
 [/flxzz.com/]127.0.0.1
+[/fly-airchina.com/]127.0.0.1
 [/fly-exp.com/]127.0.0.1
 [/fly139.com/]127.0.0.1
 [/fly160.com/]127.0.0.1
@@ -35626,7 +35628,6 @@
 [/fphs.cc/]127.0.0.1
 [/fphs5.com/]127.0.0.1
 [/fpi-inc.com/]127.0.0.1
-[/fpinit.itunes.apple.com/]127.0.0.1
 [/fpliu.com/]127.0.0.1
 [/fpsace.com/]127.0.0.1
 [/fpsjk.com/]127.0.0.1
@@ -36108,6 +36109,7 @@
 [/funcrea.com/]127.0.0.1
 [/functionads.com/]127.0.0.1
 [/functionaltextilesshanghai.com/]127.0.0.1
+[/functiongraph.run/]127.0.0.1
 [/functorz.com/]127.0.0.1
 [/fund001.com/]127.0.0.1
 [/fundebug.com/]127.0.0.1
@@ -37728,7 +37730,6 @@
 [/geesic.com/]127.0.0.1
 [/geespace.com/]127.0.0.1
 [/geetest.com/]127.0.0.1
-[/geetest.datasink.sensorsdata.cn/]127.0.0.1
 [/geevisit.com/]127.0.0.1
 [/geewaza.com/]127.0.0.1
 [/geexek.com/]127.0.0.1
@@ -37892,6 +37893,7 @@
 [/getddhospi.com/]127.0.0.1
 [/getehu.com/]127.0.0.1
 [/getelighting.com/]127.0.0.1
+[/getfeishu.com/]127.0.0.1
 [/getgetai.com/]127.0.0.1
 [/gethover.com/]127.0.0.1
 [/getiis.com/]127.0.0.1
@@ -37901,6 +37903,7 @@
 [/getpm.com/]127.0.0.1
 [/getquicker.net/]127.0.0.1
 [/getrebuild.com/]127.0.0.1
+[/getsays.com/]127.0.0.1
 [/getsurfboard.com/]127.0.0.1
 [/gettopacoustic.com/]127.0.0.1
 [/getu.fun/]127.0.0.1
@@ -38549,6 +38552,8 @@
 [/gifhome.com/]127.0.0.1
 [/gifpay.com/]127.0.0.1
 [/gifshow.com/]127.0.0.1
+[/giftatdw.com/]127.0.0.1
+[/giftattoday.com/]127.0.0.1
 [/giftres.com/]127.0.0.1
 [/giftsbeijing.com/]127.0.0.1
 [/gifu-pr.com/]127.0.0.1
@@ -38860,6 +38865,7 @@
 [/global-otc.com/]127.0.0.1
 [/global-scsl.com/]127.0.0.1
 [/global-tio2.com/]127.0.0.1
+[/global.prd.cdn.globalsign.com/]127.0.0.1
 [/global56.com/]127.0.0.1
 [/globalaccentchinese.com/]127.0.0.1
 [/globalauthorid.com/]127.0.0.1
@@ -38875,7 +38881,6 @@
 [/globalnevs.com/]127.0.0.1
 [/globalpingbao.com/]127.0.0.1
 [/globalscanner.com/]127.0.0.1
-[/globalsign.com/]127.0.0.1
 [/globalsigncdn.com/]127.0.0.1
 [/globalslb.net/]127.0.0.1
 [/globalso.com/]127.0.0.1
@@ -39153,7 +39158,6 @@
 [/goforandroid.com/]127.0.0.1
 [/gofreeplay.com/]127.0.0.1
 [/gofrp.org/]127.0.0.1
-[/gog.qtlglb.com/]127.0.0.1
 [/gogbuy.com/]127.0.0.1
 [/gogo.so/]127.0.0.1
 [/gogo123.com/]127.0.0.1
@@ -39894,7 +39898,6 @@
 [/gsp85-cn-ssl.ls.apple.com/]127.0.0.1
 [/gspaceteam.com/]127.0.0.1
 [/gspe11-2-cn-ssl.ls.apple.com/]127.0.0.1
-[/gspe12-cn-ssl.ls.apple.com/]127.0.0.1
 [/gspe19-2-cn-ssl.ls-apple.com.akadns.net/]127.0.0.1
 [/gspe19-2-cn-ssl.ls.apple.com/]127.0.0.1
 [/gspe19-cn-ssl.ls.apple.com/]127.0.0.1
@@ -39903,7 +39906,6 @@
 [/gspe21-ssl.ls.apple.com/]127.0.0.1
 [/gspe35-ssl.ls.apple.com/]127.0.0.1
 [/gspe79-cn-ssl.ls.apple.com/]127.0.0.1
-[/gspe85-cn-ssl.ls.apple.com/]127.0.0.1
 [/gspst.com/]127.0.0.1
 [/gspt.com/]127.0.0.1
 [/gspxonline.com/]127.0.0.1
@@ -44133,8 +44135,11 @@
 [/hapg-hitachi.com/]127.0.0.1
 [/hapi123.net/]127.0.0.1
 [/hapids.com/]127.0.0.1
+[/hapierxia.com/]127.0.0.1
 [/hapigo.com/]127.0.0.1
 [/hapingapp.com/]127.0.0.1
+[/hapipixia.com/]127.0.0.1
+[/hapiyixia.com/]127.0.0.1
 [/hapjs.org/]127.0.0.1
 [/haplat.net/]127.0.0.1
 [/happi123.com/]127.0.0.1
@@ -45162,7 +45167,6 @@
 [/hellodive.com/]127.0.0.1
 [/hellof1.com/]127.0.0.1
 [/helloflask.com/]127.0.0.1
-[/hellofontpreview.oss-cn-beijing.aliyuncs.com/]127.0.0.1
 [/hellogame.net/]127.0.0.1
 [/hellogithub.com/]127.0.0.1
 [/hellogitlab.com/]127.0.0.1
@@ -45186,7 +45190,6 @@
 [/hellotyping.com/]127.0.0.1
 [/helloweba.net/]127.0.0.1
 [/hellowebfont.com/]127.0.0.1
-[/hellowebfonts.oss-cn-beijing.aliyuncs.com/]127.0.0.1
 [/hellowgame.com/]127.0.0.1
 [/helloworld.net/]127.0.0.1
 [/helloxkb.com/]127.0.0.1
@@ -45482,7 +45485,6 @@
 [/heythings-iot.com/]127.0.0.1
 [/heytime.com/]127.0.0.1
 [/heyuanxw.com/]127.0.0.1
-[/heyuedi.com/]127.0.0.1
 [/heyun100.com/]127.0.0.1
 [/heyunnet.com/]127.0.0.1
 [/heywhale.com/]127.0.0.1
@@ -47255,7 +47257,6 @@
 [/hospit.net/]127.0.0.1
 [/hospital-cqjs.com/]127.0.0.1
 [/hospital-cqmu.com/]127.0.0.1
-[/hospital.pku.edu.cn/]127.0.0.1
 [/hospital2.com/]127.0.0.1
 [/hospitalkg.com/]127.0.0.1
 [/hospitalshy.com/]127.0.0.1
@@ -47269,6 +47270,7 @@
 [/hostbbs.net/]127.0.0.1
 [/hostbuf.com/]127.0.0.1
 [/hostdie.com/]127.0.0.1
+[/hostedocsp.atlas.globalsign.com/]127.0.0.1
 [/hostgw.net/]127.0.0.1
 [/hostidc.net/]127.0.0.1
 [/hostloc.me/]127.0.0.1
@@ -47299,6 +47301,7 @@
 [/hotgamehl.com/]127.0.0.1
 [/hotgopark.com/]127.0.0.1
 [/hotiis.com/]127.0.0.1
+[/hotjk007.asia/]127.0.0.1
 [/hotkidclub.com/]127.0.0.1
 [/hotking.com/]127.0.0.1
 [/hotlcd.com/]127.0.0.1
@@ -50228,7 +50231,9 @@
 [/ibbwhat.com/]127.0.0.1
 [/ibcet.org/]127.0.0.1
 [/ibczy.com/]127.0.0.1
+[/ibdxiguaimg.com/]127.0.0.1
 [/ibdxigualive.com/]127.0.0.1
+[/ibdxiguastatic.com/]127.0.0.1
 [/ibdxiguavod.com/]127.0.0.1
 [/ibee360.com/]127.0.0.1
 [/ibeidiao.com/]127.0.0.1
@@ -50748,6 +50753,7 @@
 [/idongde.com/]127.0.0.1
 [/idongdong.com/]127.0.0.1
 [/idongniu.com/]127.0.0.1
+[/idonguapi.com/]127.0.0.1
 [/idongzhi.com/]127.0.0.1
 [/idooshu.com/]127.0.0.1
 [/idosend.com/]127.0.0.1
@@ -51324,6 +51330,7 @@
 [/ilovezz.com/]127.0.0.1
 [/ilsungf.com/]127.0.0.1
 [/ilucky.net/]127.0.0.1
+[/iluckysf.net/]127.0.0.1
 [/iluezhi.com/]127.0.0.1
 [/ilufan.com/]127.0.0.1
 [/iluhang.com/]127.0.0.1
@@ -51362,7 +51369,6 @@
 [/images-cn-8.ssl-images-amazon.com/]127.0.0.1
 [/images-cn.ssl-images-amazon.com/]127.0.0.1
 [/images.apple.com.edgekey.net.globalredir.akadns.net/]127.0.0.1
-[/images3.tripcdn.com/]127.0.0.1
 [/imagestoryai.com/]127.0.0.1
 [/imageter.com/]127.0.0.1
 [/imagetotxt.com/]127.0.0.1
@@ -51438,6 +51444,7 @@
 [/img.net/]127.0.0.1
 [/img.run/]127.0.0.1
 [/img.samsungapps.com/]127.0.0.1
+[/img.samsungapps.com.akadns99.net/]127.0.0.1
 [/img.vin/]127.0.0.1
 [/img001.com/]127.0.0.1
 [/img005.com/]127.0.0.1
@@ -51620,9 +51627,7 @@
 [/inad.com/]127.0.0.1
 [/inadvanceof.com/]127.0.0.1
 [/inaink.com/]127.0.0.1
-[/inappcheck-cn.itunes-apple.com.akadns.net/]127.0.0.1
-[/inappcheck-lb.itunes-apple.com.akadns.net/]127.0.0.1
-[/inappcheck.itunes.apple.com/]127.0.0.1
+[/inanguapi.com/]127.0.0.1
 [/inav.site/]127.0.0.1
 [/inbeing.net/]127.0.0.1
 [/inbilin.com/]127.0.0.1
@@ -51693,6 +51698,7 @@
 [/info-monitor.com/]127.0.0.1
 [/info-onesky.com/]127.0.0.1
 [/info.cc/]127.0.0.1
+[/info.support.web02.huawei.akadns99.net/]127.0.0.1
 [/info10.com/]127.0.0.1
 [/info110.com/]127.0.0.1
 [/info35.com/]127.0.0.1
@@ -51754,9 +51760,6 @@
 [/init-s01st-lb.push-apple.com.akadns.net/]127.0.0.1
 [/init-s01st.push.apple.com/]127.0.0.1
 [/init.ess.apple.com/]127.0.0.1
-[/init.gc-lb.apple.com.akadns.net/]127.0.0.1
-[/init.gc.apple.com/]127.0.0.1
-[/init.itunes.apple.com/]127.0.0.1
 [/initaa.com/]127.0.0.1
 [/initac.com/]127.0.0.1
 [/initaf.com/]127.0.0.1
@@ -52014,7 +52017,6 @@
 [/ios222.com/]127.0.0.1
 [/ios28.com/]127.0.0.1
 [/ios98.com/]127.0.0.1
-[/iosapps.itunes.apple.com/]127.0.0.1
 [/iosapps.itunes.g.aaplimg.com/]127.0.0.1
 [/iosask.com/]127.0.0.1
 [/ioser.fun/]127.0.0.1
@@ -52890,6 +52892,7 @@
 [/ixiatxt.com/]127.0.0.1
 [/ixiede.com/]127.0.0.1
 [/ixigua.com/]127.0.0.1
+[/ixiguapi.com/]127.0.0.1
 [/ixiguavideo.com/]127.0.0.1
 [/ixilou.com/]127.0.0.1
 [/iximo.com/]127.0.0.1
@@ -52999,7 +53002,6 @@
 [/iyz168.com/]127.0.0.1
 [/izacholsm.com/]127.0.0.1
 [/izaodao.com/]127.0.0.1
-[/izatcloud.net/]127.0.0.1
 [/izattime.qcomgeo2.com/]127.0.0.1
 [/izazamall.com/]127.0.0.1
 [/izb.pub/]127.0.0.1
@@ -53056,6 +53058,7 @@
 [/j-techcnc.com/]127.0.0.1
 [/j-test.com/]127.0.0.1
 [/j-ui.com/]127.0.0.1
+[/j.people.com.cn.akadns99.net/]127.0.0.1
 [/j03og.app/]127.0.0.1
 [/j1998.com/]127.0.0.1
 [/j1j5q683cj.world/]127.0.0.1
@@ -56008,6 +56011,7 @@
 [/jp-tencentclb.net/]127.0.0.1
 [/jp-tencentclb.work/]127.0.0.1
 [/jp.com/]127.0.0.1
+[/jp.globalsign.com/]127.0.0.1
 [/jp.run/]127.0.0.1
 [/jp0663.com/]127.0.0.1
 [/jpbeta.net/]127.0.0.1
@@ -56134,7 +56138,6 @@
 [/js-aeg.com/]127.0.0.1
 [/js-aerfa.com/]127.0.0.1
 [/js-cct.com/]127.0.0.1
-[/js-cdn.music.apple.com/]127.0.0.1
 [/js-cxjt.com/]127.0.0.1
 [/js-dw.com/]127.0.0.1
 [/js-emap.com/]127.0.0.1
@@ -56992,6 +56995,7 @@
 [/juneyao.com/]127.0.0.1
 [/juneyaoair.com/]127.0.0.1
 [/juneyaoairlines.com/]127.0.0.1
+[/juneyaotravelvolc.com/]127.0.0.1
 [/junezx.com/]127.0.0.1
 [/junfull.com/]127.0.0.1
 [/jungewang.com/]127.0.0.1
@@ -58984,7 +58988,6 @@
 [/klyang.com/]127.0.0.1
 [/klzhlogistics.com/]127.0.0.1
 [/km.com/]127.0.0.1
-[/km.support.apple.com/]127.0.0.1
 [/km10z.net/]127.0.0.1
 [/km169.net/]127.0.0.1
 [/km1818.com/]127.0.0.1
@@ -59374,29 +59377,17 @@
 [/ksmobile.com/]127.0.0.1
 [/ksmobile.net/]127.0.0.1
 [/ksmq5a9kxzmr.com/]127.0.0.1
-[/ksn-cinfo-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-cinfo.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-crypto-info-geo.kaspersky-labs.com/]127.0.0.1
-[/ksn-crypto-kas-geo.kaspersky-labs.com/]127.0.0.1
-[/ksn-crypto-tcert-geo.kaspersky-labs.com/]127.0.0.1
-[/ksn-crypto-url-geo.kaspersky-labs.com/]127.0.0.1
-[/ksn-crypto-verdict-geo.kaspersky-labs.com/]127.0.0.1
-[/ksn-crypto-wifiplus-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-crypto-wifiplus.geoksn.kaspersky.com/]127.0.0.1
 [/ksn-dc1-cert.geoksn.kaspersky.com/]127.0.0.1
 [/ksn-dc1-file.geoksn.kaspersky.com/]127.0.0.1
 [/ksn-dc1.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-file-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-file.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-info-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-info.geoksn.kaspersky.com/]127.0.0.1
 [/ksn-kas.geoksn.kaspersky.com/]127.0.0.1
 [/ksn-mdr.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-tcert-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-tcert.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-url-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-url.geoksn.kaspersky.com/]127.0.0.1
-[/ksn-verdict-geo.kaspersky-labs.com/]127.0.0.1
 [/ksn-verdict.geoksn.kaspersky.com/]127.0.0.1
 [/ksndsa.com/]127.0.0.1
 [/ksnows.com/]127.0.0.1
@@ -59588,6 +59579,7 @@
 [/kuaile800.com/]127.0.0.1
 [/kuailedo.com/]127.0.0.1
 [/kuailelunwen.com/]127.0.0.1
+[/kuailepipixia.com/]127.0.0.1
 [/kuailetongyao.com/]127.0.0.1
 [/kuailexs.com/]127.0.0.1
 [/kuailexue.com/]127.0.0.1
@@ -60591,6 +60583,7 @@
 [/larkcloud.com/]127.0.0.1
 [/larkcloud.net/]127.0.0.1
 [/larkfn.com/]127.0.0.1
+[/larkmeetings.com/]127.0.0.1
 [/larkoffice.com/]127.0.0.1
 [/larkofficeapp-boe.com/]127.0.0.1
 [/larkofficeapp-pre.com/]127.0.0.1
@@ -60601,10 +60594,16 @@
 [/larkofficepkg.com/]127.0.0.1
 [/larkofficepre.com/]127.0.0.1
 [/larkroad.com/]127.0.0.1
+[/larkrooms.com/]127.0.0.1
+[/larksuite-pre.com/]127.0.0.1
 [/larksuite.com/]127.0.0.1
+[/larksuite.com.ttdns1.com/]127.0.0.1
+[/larksuite.com.ttdns2.com/]127.0.0.1
 [/larksuitecdn.com/]127.0.0.1
 [/larksuiteimg-boe.com/]127.0.0.1
 [/larksuiteimg-pre.com/]127.0.0.1
+[/larksuiteimg.com/]127.0.0.1
+[/larkvc.com/]127.0.0.1
 [/larkworld.com/]127.0.0.1
 [/larmace.com/]127.0.0.1
 [/larryms.com/]127.0.0.1
@@ -61303,6 +61302,7 @@
 [/letschuhai.com/]127.0.0.1
 [/letsfilm.org/]127.0.0.1
 [/letsgaga.com/]127.0.0.1
+[/letsign.com/]127.0.0.1
 [/letsinno.com/]127.0.0.1
 [/letssepub.com/]127.0.0.1
 [/letsvisa.com/]127.0.0.1
@@ -62024,6 +62024,7 @@
 [/linglingkaimen.com/]127.0.0.1
 [/linglingmo.site/]127.0.0.1
 [/linglong.dev/]127.0.0.1
+[/linglong.space/]127.0.0.1
 [/linglongart.com/]127.0.0.1
 [/linglonglife.com/]127.0.0.1
 [/linglongtech.com/]127.0.0.1
@@ -62909,6 +62910,11 @@
 [/lofter.com/]127.0.0.1
 [/lofu.net/]127.0.0.1
 [/log-research.com/]127.0.0.1
+[/log-sdk.gifshow.com/]127.0.0.1
+[/log3-applog-hl.fqnovel.com/]127.0.0.1
+[/log3-applog.fqnovel.com/]127.0.0.1
+[/log5-applog-hl.fqnovel.com/]127.0.0.1
+[/log5-applog.fqnovel.com/]127.0.0.1
 [/logacg.com/]127.0.0.1
 [/logclub.com/]127.0.0.1
 [/logi.im/]127.0.0.1
@@ -63559,6 +63565,7 @@
 [/luckycoffee.com/]127.0.0.1
 [/luckycup.com/]127.0.0.1
 [/luckyop.com/]127.0.0.1
+[/luckysf.net/]127.0.0.1
 [/luckyuyin.com/]127.0.0.1
 [/luckyxp.net/]127.0.0.1
 [/lucode.net/]127.0.0.1
@@ -63614,6 +63621,7 @@
 [/lujiandairy.com/]127.0.0.1
 [/lujianxin.com/]127.0.0.1
 [/lujiazuiforum.org/]127.0.0.1
+[/lujincaifu.com/]127.0.0.1
 [/lujingtao.com/]127.0.0.1
 [/lujiya.com/]127.0.0.1
 [/lujun9972.win/]127.0.0.1
@@ -63797,7 +63805,6 @@
 [/luzhoubs.com/]127.0.0.1
 [/luzhoufood.com/]127.0.0.1
 [/luzhouok.com/]127.0.0.1
-[/lv.queniujq.cn/]127.0.0.1
 [/lv96.com/]127.0.0.1
 [/lvanol.com/]127.0.0.1
 [/lvbad.com/]127.0.0.1
@@ -63980,6 +63987,7 @@
 [/lxny.vip/]127.0.0.1
 [/lxq7t234u.shop/]127.0.0.1
 [/lxqrmyy.com/]127.0.0.1
+[/lxqskj.com/]127.0.0.1
 [/lxrcsc.com/]127.0.0.1
 [/lxsales.com/]127.0.0.1
 [/lxsec.com/]127.0.0.1
@@ -64050,6 +64058,8 @@
 [/lyd-china.com/]127.0.0.1
 [/lyd6688.com/]127.0.0.1
 [/lydaas.com/]127.0.0.1
+[/lydaas.net/]127.0.0.1
+[/lydass.net/]127.0.0.1
 [/lydezx.net/]127.0.0.1
 [/lydfyy.com/]127.0.0.1
 [/lydhb888.com/]127.0.0.1
@@ -64430,8 +64440,10 @@
 [/lzzyy.com/]127.0.0.1
 [/m-edu.com/]127.0.0.1
 [/m-hero.com/]127.0.0.1
+[/m-mall-origin.icbc.perf.akadns99.net/]127.0.0.1
 [/m-team.cc/]127.0.0.1
 [/m.567it.com/]127.0.0.1
+[/m.mall.icbc.com.cn.icbcweb.akadns99.net/]127.0.0.1
 [/m1.run/]127.0.0.1
 [/m123.com/]127.0.0.1
 [/m12315.com/]127.0.0.1
@@ -64931,6 +64943,7 @@
 [/maodou.com/]127.0.0.1
 [/maodouapp.com/]127.0.0.1
 [/maodouketang.com/]127.0.0.1
+[/maoer.com/]127.0.0.1
 [/maoercdn.com/]127.0.0.1
 [/maoflag.net/]127.0.0.1
 [/maogang.com/]127.0.0.1
@@ -65001,9 +65014,9 @@
 [/maplecheck.tech/]127.0.0.1
 [/maplef.net/]127.0.0.1
 [/mapmapping.com/]127.0.0.1
+[/mappcloud.com/]127.0.0.1
 [/mappn.com/]127.0.0.1
 [/maproelec.com/]127.0.0.1
-[/maps.apple.com/]127.0.0.1
 [/maptalks.com/]127.0.0.1
 [/mapvq.com/]127.0.0.1
 [/maqinnews.com/]127.0.0.1
@@ -65410,7 +65423,6 @@
 [/mdown.asia/]127.0.0.1
 [/mdpda.com/]127.0.0.1
 [/mdpetrotech.com/]127.0.0.1
-[/mdr.ksn.kaspersky-labs.com/]127.0.0.1
 [/mdrmyy.com/]127.0.0.1
 [/mdsin.com/]127.0.0.1
 [/mdsmos.com/]127.0.0.1
@@ -66754,7 +66766,6 @@
 [/misaka.center/]127.0.0.1
 [/misakamoe.com/]127.0.0.1
 [/misall.com/]127.0.0.1
-[/misc-assets.itunes.apple.com/]127.0.0.1
 [/miscd.com/]127.0.0.1
 [/mishang.com/]127.0.0.1
 [/mishangkeji.com/]127.0.0.1
@@ -67106,6 +67117,8 @@
 [/mobike.com/]127.0.0.1
 [/mobile.ccdntech.com/]127.0.0.1
 [/mobileanjian.com/]127.0.0.1
+[/mobileapp-assets-staging.razerzone.com/]127.0.0.1
+[/mobileapp-assets.razerzone.com/]127.0.0.1
 [/mobilebone.org/]127.0.0.1
 [/mobiledissector.com/]127.0.0.1
 [/mobilegamebase.com/]127.0.0.1
@@ -67376,7 +67389,6 @@
 [/monv.com/]127.0.0.1
 [/monxin.com/]127.0.0.1
 [/moocollege.com/]127.0.0.1
-[/moocs.unipus.cn/]127.0.0.1
 [/mooctest.net/]127.0.0.1
 [/moodmoon.com/]127.0.0.1
 [/moodoon.com/]127.0.0.1
@@ -67925,8 +67937,6 @@
 [/musiceol.com/]127.0.0.1
 [/musicgw.com/]127.0.0.1
 [/musiclemon.net/]127.0.0.1
-[/musicstatus.itunes.apple.com/]127.0.0.1
-[/musicstatus.music.apple.com/]127.0.0.1
 [/musiness.vip/]127.0.0.1
 [/muslimwww.com/]127.0.0.1
 [/mussgirl.store/]127.0.0.1
@@ -67980,7 +67990,6 @@
 [/mvashanghai.org/]127.0.0.1
 [/mvhere.com/]127.0.0.1
 [/mvmaster.com/]127.0.0.1
-[/mvod.itunes.apple.com/]127.0.0.1
 [/mvopri5ac153.com/]127.0.0.1
 [/mvorgexv.com/]127.0.0.1
 [/mvote.net/]127.0.0.1
@@ -68121,7 +68130,6 @@
 [/myanmarembassybeijing.com/]127.0.0.1
 [/myanonamouse.net/]127.0.0.1
 [/myapp.com/]127.0.0.1
-[/myapp.itunes.apple.com/]127.0.0.1
 [/myapp.ltd/]127.0.0.1
 [/myappdl1.com/]127.0.0.1
 [/myappdl1.net/]127.0.0.1
@@ -68144,7 +68152,6 @@
 [/mycaidan.com/]127.0.0.1
 [/mycaigou.com/]127.0.0.1
 [/mycaijing.com/]127.0.0.1
-[/mycall.click/]127.0.0.1
 [/mycar58.com/]127.0.0.1
 [/mycaraok.com/]127.0.0.1
 [/mycarbar.com/]127.0.0.1
@@ -68499,7 +68506,6 @@
 [/mzsrmyy.com/]127.0.0.1
 [/mzssysmyxgs.com/]127.0.0.1
 [/mzstatic.com/]127.0.0.1
-[/mzstorekit.itunes.apple.com/]127.0.0.1
 [/mzsvn.com/]127.0.0.1
 [/mztgame.com/]127.0.0.1
 [/mztspa.com/]127.0.0.1
@@ -68515,6 +68521,10 @@
 [/mzyjfcn.com/]127.0.0.1
 [/mzyun.ren/]127.0.0.1
 [/mzyunyin.com/]127.0.0.1
+[/mzyyfck.com/]127.0.0.1
+[/mzyygb.com/]127.0.0.1
+[/mzyygk.com/]127.0.0.1
+[/mzyyzl.com/]127.0.0.1
 [/mzyz.com/]127.0.0.1
 [/mzzhgcc.com/]127.0.0.1
 [/mzzjw.com/]127.0.0.1
@@ -68974,6 +68984,7 @@
 [/nbyjrf.com/]127.0.0.1
 [/nbyouth.com/]127.0.0.1
 [/nbyyz.com/]127.0.0.1
+[/nbyzfeyy.com/]127.0.0.1
 [/nbyzyy.com/]127.0.0.1
 [/nbzhongxin.com/]127.0.0.1
 [/nbzhuzhai.com/]127.0.0.1
@@ -69159,7 +69170,6 @@
 [/neosey.com/]127.0.0.1
 [/neoyon.com/]127.0.0.1
 [/nep-logistics.com/]127.0.0.1
-[/nephele.tripcdn.com/]127.0.0.1
 [/neptcn.com/]127.0.0.1
 [/neptunus.com/]127.0.0.1
 [/neqtahotelshanghai.com/]127.0.0.1
@@ -70874,7 +70884,6 @@
 [/noxpadelsale.com/]127.0.0.1
 [/noxxxx.com/]127.0.0.1
 [/noyes88.com/]127.0.0.1
-[/np-edge.itunes.apple.com/]127.0.0.1
 [/np176.com/]127.0.0.1
 [/npbeta.com/]127.0.0.1
 [/npc233.com/]127.0.0.1
@@ -71333,8 +71342,8 @@
 [/o2onet.com/]127.0.0.1
 [/o2packs.com/]127.0.0.1
 [/o2pcn.com/]127.0.0.1
-[/o365cn.com/]127.0.0.1
 [/o37o.net/]127.0.0.1
+[/o3community.web03.huawei.akadns99.net/]127.0.0.1
 [/o3ndix.com/]127.0.0.1
 [/o571.com/]127.0.0.1
 [/o5zyk9vu2d.com/]127.0.0.1
@@ -71425,15 +71434,19 @@
 [/ocimg.com/]127.0.0.1
 [/oclean.com/]127.0.0.1
 [/oclkj.com/]127.0.0.1
+[/ocngs.globalsign.com/]127.0.0.1
 [/ocpuritech.com/]127.0.0.1
 [/ocsjs.com/]127.0.0.1
 [/ocsp.apple.com/]127.0.0.1
+[/ocsp.globalsign.com/]127.0.0.1
 [/ocsp.pki.goog/]127.0.0.1
 [/ocsp.us.cdnetworks.com/]127.0.0.1
 [/ocsp2.apple.com/]127.0.0.1
+[/ocsp2.globalsign.com/]127.0.0.1
 [/ocssaas.com/]127.0.0.1
 [/oct-asia.com/]127.0.0.1
 [/oct-cts.com/]127.0.0.1
+[/octavedge.com/]127.0.0.1
 [/octbay.com/]127.0.0.1
 [/octcommercial.com/]127.0.0.1
 [/octeshow.com/]127.0.0.1
@@ -71961,7 +71974,6 @@
 [/opencloudgpt.online/]127.0.0.1
 [/opencloudos.org/]127.0.0.1
 [/opencloudos.tech/]127.0.0.1
-[/opencourse.pku.edu.cn/]127.0.0.1
 [/opencourt.vip/]127.0.0.1
 [/opendatalab.com/]127.0.0.1
 [/opendns123.com/]127.0.0.1
@@ -72033,6 +72045,8 @@
 [/opplestore.com/]127.0.0.1
 [/oppo.com/]127.0.0.1
 [/oppo.mobi/]127.0.0.1
+[/oppocolor.com/]127.0.0.1
+[/oppocoloros.com/]127.0.0.1
 [/oppodigital.com/]127.0.0.1
 [/oppoer.me/]127.0.0.1
 [/oppofind.com/]127.0.0.1
@@ -72245,7 +72259,6 @@
 [/osw3c.com/]127.0.0.1
 [/oswhy.com/]127.0.0.1
 [/osx.cx/]127.0.0.1
-[/osxapps.itunes.apple.com/]127.0.0.1
 [/osxapps.itunes.g.aaplimg.com/]127.0.0.1
 [/osxxy.com/]127.0.0.1
 [/osyunwei.com/]127.0.0.1
@@ -72520,64 +72533,36 @@
 [/p-sig-dom.net/]127.0.0.1
 [/p.biz/]127.0.0.1
 [/p.bstarstatic.com/]127.0.0.1
-[/p00.upd.kaspersky.com/]127.0.0.1
-[/p01.upd.kaspersky.com/]127.0.0.1
-[/p02.upd.kaspersky.com/]127.0.0.1
 [/p023.com/]127.0.0.1
-[/p03.upd.kaspersky.com/]127.0.0.1
 [/p0371.com/]127.0.0.1
-[/p04.upd.kaspersky.com/]127.0.0.1
 [/p0431.com/]127.0.0.1
 [/p04e.com/]127.0.0.1
-[/p05.upd.kaspersky.com/]127.0.0.1
-[/p06.upd.kaspersky.com/]127.0.0.1
-[/p07.upd.kaspersky.com/]127.0.0.1
-[/p08.upd.kaspersky.com/]127.0.0.1
-[/p09.upd.kaspersky.com/]127.0.0.1
 [/p0kc9ym05p.com/]127.0.0.1
 [/p0y.com/]127.0.0.1
-[/p1-juejin.byteimg.com/]127.0.0.1
 [/p1.com/]127.0.0.1
-[/p10.upd.kaspersky.com/]127.0.0.1
-[/p11.upd.kaspersky.com/]127.0.0.1
-[/p12.upd.kaspersky.com/]127.0.0.1
 [/p12345.com/]127.0.0.1
-[/p13.upd.kaspersky.com/]127.0.0.1
-[/p14.upd.kaspersky.com/]127.0.0.1
-[/p15.upd.kaspersky.com/]127.0.0.1
-[/p16.upd.kaspersky.com/]127.0.0.1
-[/p17.upd.kaspersky.com/]127.0.0.1
-[/p18.upd.kaspersky.com/]127.0.0.1
-[/p19.upd.kaspersky.com/]127.0.0.1
-[/p2-juejin.byteimg.com/]127.0.0.1
 [/p24p75149p.com/]127.0.0.1
 [/p2cdn.com/]127.0.0.1
 [/p2hp.com/]127.0.0.1
 [/p2p001.com/]127.0.0.1
 [/p2peye.com/]127.0.0.1
 [/p2psearchers.com/]127.0.0.1
-[/p3-juejin.byteimg.com/]127.0.0.1
-[/p3-novel.byteimg.com/]127.0.0.1
+[/p3-ad-sign.byteimg.com/]127.0.0.1
 [/p33t5y8b97.com/]127.0.0.1
 [/p3tw43cwvb.com/]127.0.0.1
-[/p4-juejin.byteimg.com/]127.0.0.1
 [/p4pfile.com/]127.0.0.1
 [/p4pp.com/]127.0.0.1
 [/p4ws8zptrrdc6.com/]127.0.0.1
 [/p4wtpoqzihi8v.com/]127.0.0.1
-[/p5-juejin.byteimg.com/]127.0.0.1
 [/p555.cc/]127.0.0.1
 [/p5t28ylet56a.com/]127.0.0.1
 [/p5w.net/]127.0.0.1
-[/p6-juejin.byteimg.com/]127.0.0.1
-[/p6-novel.byteimg.com/]127.0.0.1
+[/p6-ad-sign.byteimg.com/]127.0.0.1
 [/p6air.com/]127.0.0.1
 [/p6sai.com/]127.0.0.1
-[/p7-juejin.byteimg.com/]127.0.0.1
-[/p8-juejin.byteimg.com/]127.0.0.1
 [/p80.net/]127.0.0.1
 [/p8games.com/]127.0.0.1
-[/p9-juejin.byteimg.com/]127.0.0.1
+[/p9-ad-sign.byteimg.com/]127.0.0.1
 [/p96q3p1m93.world/]127.0.0.1
 [/p99998888.com/]127.0.0.1
 [/pa.ci/]127.0.0.1
@@ -72739,6 +72724,7 @@
 [/pandapaint.net/]127.0.0.1
 [/pandara.xyz/]127.0.0.1
 [/pandaremit.com/]127.0.0.1
+[/pandarzli.com/]127.0.0.1
 [/pandateacher.com/]127.0.0.1
 [/pandax.wiki/]127.0.0.1
 [/pandolia.net/]127.0.0.1
@@ -73077,9 +73063,7 @@
 [/pcz.net/]127.0.0.1
 [/pczhi.com/]127.0.0.1
 [/pd-italent.com/]127.0.0.1
-[/pd-nk.itunes.apple.com/]127.0.0.1
 [/pd-sts.com/]127.0.0.1
-[/pd.itunes.apple.com/]127.0.0.1
 [/pd120.com/]127.0.0.1
 [/pd17.com/]127.0.0.1
 [/pdai.tech/]127.0.0.1
@@ -73235,6 +73219,7 @@
 [/pengyihotel.com/]127.0.0.1
 [/pengyou.com/]127.0.0.1
 [/pengyou.net/]127.0.0.1
+[/pengyoudewu.com/]127.0.0.1
 [/pengyoukan.com/]127.0.0.1
 [/pengyuanled.com/]127.0.0.1
 [/pengyuwei.net/]127.0.0.1
@@ -73338,6 +73323,8 @@
 [/pgjcqm.com/]127.0.0.1
 [/pgjxo.com/]127.0.0.1
 [/pgl-world.com/]127.0.0.1
+[/pglstatp-sdk-toutiao.com/]127.0.0.1
+[/pglstatp-snssdk-toutiao.com/]127.0.0.1
 [/pglstatp-toutiao-b.com/]127.0.0.1
 [/pglstatp-toutiao.com/]127.0.0.1
 [/pgmcatalyst.com/]127.0.0.1
@@ -73405,6 +73392,7 @@
 [/phoemix.net/]127.0.0.1
 [/phoenix-ea.com/]127.0.0.1
 [/phoenixfilters.net/]127.0.0.1
+[/phoenixmiles.com/]127.0.0.1
 [/phoenixtea.org/]127.0.0.1
 [/phoenixtv.com/]127.0.0.1
 [/phoent.com/]127.0.0.1
@@ -73519,7 +73507,6 @@
 [/piaviation.com/]127.0.0.1
 [/pic-cname.cc/]127.0.0.1
 [/pic-png.com/]127.0.0.1
-[/pic.tripcdn.com/]127.0.0.1
 [/pic16.com/]127.0.0.1
 [/pic21.com/]127.0.0.1
 [/pic315.com/]127.0.0.1
@@ -73606,6 +73593,7 @@
 [/pinfun.com/]127.0.0.1
 [/ping-an.net/]127.0.0.1
 [/ping-jia.net/]127.0.0.1
+[/ping.ubnt.com/]127.0.0.1
 [/ping99.com/]127.0.0.1
 [/pingan.com/]127.0.0.1
 [/pingan.com.hk/]127.0.0.1
@@ -73738,6 +73726,7 @@
 [/pipishu.com/]127.0.0.1
 [/pipiti.com/]127.0.0.1
 [/pipix.com/]127.0.0.1
+[/pipixiaha.com/]127.0.0.1
 [/pipixue.com/]127.0.0.1
 [/pipsemi.com/]127.0.0.1
 [/pipuda.com/]127.0.0.1
@@ -73761,6 +73750,7 @@
 [/pixivic.com/]127.0.0.1
 [/pixpark.net/]127.0.0.1
 [/piyanzi.com/]127.0.0.1
+[/piyipiba.com/]127.0.0.1
 [/pj-666.com/]127.0.0.1
 [/pj-road.com/]127.0.0.1
 [/pj.com/]127.0.0.1
@@ -73858,11 +73848,8 @@
 [/platinum-traveller.com/]127.0.0.1
 [/platinumchina.com/]127.0.0.1
 [/play-analytics.com/]127.0.0.1
-[/play-edge.itunes.apple.com/]127.0.0.1
 [/play.craft.moe/]127.0.0.1
-[/play.itunes.apple.com/]127.0.0.1
 [/play.jinnantv.top/]127.0.0.1
-[/play.music.apple.com/]127.0.0.1
 [/play.scrstv.com/]127.0.0.1
 [/play.sngdxsn.com/]127.0.0.1
 [/play68.com/]127.0.0.1
@@ -74004,8 +73991,6 @@
 [/pocomagnetic.com/]127.0.0.1
 [/pocsuite.org/]127.0.0.1
 [/podcast.xyz/]127.0.0.1
-[/podcasts.apple.com/]127.0.0.1
-[/podcasts.itunes.apple.com/]127.0.0.1
 [/podfest.tech/]127.0.0.1
 [/podinns.com/]127.0.0.1
 [/podjiasu.org/]127.0.0.1
@@ -74018,7 +74003,11 @@
 [/poikm.com/]127.0.0.1
 [/point-memory.com/]127.0.0.1
 [/poiuytw.com/]127.0.0.1
+[/poizon-inner.com/]127.0.0.1
+[/poizon-inner.net/]127.0.0.1
+[/poizon-support.com/]127.0.0.1
 [/poizon.com/]127.0.0.1
+[/poizon.net/]127.0.0.1
 [/poj.org/]127.0.0.1
 [/pojianyunfu.com/]127.0.0.1
 [/poke203.com/]127.0.0.1
@@ -74318,6 +74307,7 @@
 [/ppwow.cc/]127.0.0.1
 [/ppwwyyxx.com/]127.0.0.1
 [/ppx520.com/]127.0.0.1
+[/ppxhhh.com/]127.0.0.1
 [/ppxiaoshuowang.com/]127.0.0.1
 [/ppximg.com/]127.0.0.1
 [/ppxm.com/]127.0.0.1
@@ -74409,6 +74399,7 @@
 [/prodcam.cc/]127.0.0.1
 [/prodcutmodel.com/]127.0.0.1
 [/productivity.wiki/]127.0.0.1
+[/profile.globalsign.com/]127.0.0.1
 [/proginn.com/]127.0.0.1
 [/programfan.com/]127.0.0.1
 [/programmercarl.com/]127.0.0.1
@@ -76241,7 +76232,6 @@
 [/qkhg.com/]127.0.0.1
 [/qking.ink/]127.0.0.1
 [/qkisp.com/]127.0.0.1
-[/qkixeld.xyz/]127.0.0.1
 [/qkkj88.com/]127.0.0.1
 [/qkkjd.com/]127.0.0.1
 [/qkl234.com/]127.0.0.1
@@ -77622,7 +77612,6 @@
 [/radiate-electronics.com/]127.0.0.1
 [/radida.com/]127.0.0.1
 [/radilush.com/]127.0.0.1
-[/radio.itunes.apple.com/]127.0.0.1
 [/radio1964.com/]127.0.0.1
 [/radio366.com/]127.0.0.1
 [/radiotj.com/]127.0.0.1
@@ -77798,6 +77787,8 @@
 [/rayvision.com/]127.0.0.1
 [/raywit.com/]127.0.0.1
 [/razerapi.com/]127.0.0.1
+[/razerid-assets-staging.razerzone.com/]127.0.0.1
+[/razerid-assets.razerzone.com/]127.0.0.1
 [/razersynapse.com/]127.0.0.1
 [/razerzone.com/]127.0.0.1
 [/razrlele.com/]127.0.0.1
@@ -78060,6 +78051,8 @@
 [/regenchem.com/]127.0.0.1
 [/regexlab.com/]127.0.0.1
 [/regexr-cn.com/]127.0.0.1
+[/regist.alphassl.com/]127.0.0.1
+[/regist.globalsign.com/]127.0.0.1
 [/reglogo.net/]127.0.0.1
 [/regltd.com/]127.0.0.1
 [/regtm.com/]127.0.0.1
@@ -78562,6 +78555,7 @@
 [/rnhy.net/]127.0.0.1
 [/rnmachine.com/]127.0.0.1
 [/rnote.com/]127.0.0.1
+[/ro.com/]127.0.0.1
 [/ro1029mango.com/]127.0.0.1
 [/ro50.com/]127.0.0.1
 [/ro8qwpaikd4kx.com/]127.0.0.1
@@ -78938,6 +78932,10 @@
 [/rthklive2-lh.akamaihd.net/]127.0.0.1
 [/rthpc.com/]127.0.0.1
 [/rtjxssj.com/]127.0.0.1
+[/rtlog3-applog-hl.fqnovel.com/]127.0.0.1
+[/rtlog3-applog.fqnovel.com/]127.0.0.1
+[/rtlog5-applog-hl.fqnovel.com/]127.0.0.1
+[/rtlog5-applog.fqnovel.com/]127.0.0.1
 [/rtmap.com/]127.0.0.1
 [/rtmobi.cc/]127.0.0.1
 [/rtprc.org/]127.0.0.1
@@ -79202,6 +79200,7 @@
 [/rushmail.com/]127.0.0.1
 [/rushui.net/]127.0.0.1
 [/russellluo.com/]127.0.0.1
+[/russian.people.com.cn.akadns99.net/]127.0.0.1
 [/rustfisher.com/]127.0.0.1
 [/rustvnt.com/]127.0.0.1
 [/rutbr.com/]127.0.0.1
@@ -79309,6 +79308,7 @@
 [/rzbxgc.com/]127.0.0.1
 [/rzcdc.com/]127.0.0.1
 [/rzcdz2.com/]127.0.0.1
+[/rzcsassets.razerzone.com/]127.0.0.1
 [/rzfanyi.com/]127.0.0.1
 [/rzfdc.com/]127.0.0.1
 [/rzfyu.com/]127.0.0.1
@@ -79352,51 +79352,26 @@
 [/s.mzstatic.com/]127.0.0.1
 [/s.xyz/]127.0.0.1
 [/s.zampdsp.com/]127.0.0.1
-[/s00.upd.kaspersky.com/]127.0.0.1
-[/s01.upd.kaspersky.com/]127.0.0.1
-[/s02.upd.kaspersky.com/]127.0.0.1
-[/s03.upd.kaspersky.com/]127.0.0.1
-[/s04.upd.kaspersky.com/]127.0.0.1
-[/s05.upd.kaspersky.com/]127.0.0.1
 [/s0599.com/]127.0.0.1
-[/s06.upd.kaspersky.com/]127.0.0.1
-[/s07.upd.kaspersky.com/]127.0.0.1
-[/s08.upd.kaspersky.com/]127.0.0.1
-[/s09.upd.kaspersky.com/]127.0.0.1
 [/s0nnet.com/]127.0.0.1
 [/s0p6s02x28.com/]127.0.0.1
-[/s1.mzstatic.com/]127.0.0.1
-[/s10.upd.kaspersky.com/]127.0.0.1
 [/s10000.com/]127.0.0.1
-[/s11.upd.kaspersky.com/]127.0.0.1
-[/s12.upd.kaspersky.com/]127.0.0.1
-[/s13.upd.kaspersky.com/]127.0.0.1
 [/s135.com/]127.0.0.1
-[/s14.upd.kaspersky.com/]127.0.0.1
-[/s15.upd.kaspersky.com/]127.0.0.1
-[/s16.upd.kaspersky.com/]127.0.0.1
 [/s163.com/]127.0.0.1
-[/s17.upd.kaspersky.com/]127.0.0.1
-[/s18.upd.kaspersky.com/]127.0.0.1
-[/s19.upd.kaspersky.com/]127.0.0.1
 [/s1979.com/]127.0.0.1
 [/s1craft.com/]127.0.0.1
 [/s1mple.cc/]127.0.0.1
 [/s1mplecode.com/]127.0.0.1
 [/s1ths95f1r.cc/]127.0.0.1
-[/s2.mzstatic.com/]127.0.0.1
 [/s2ceda.com/]127.0.0.1
 [/s2cinc.com/]127.0.0.1
 [/s2g2b2c.com/]127.0.0.1
-[/s3.mzstatic.com/]127.0.0.1
 [/s361.com/]127.0.0.1
 [/s369.com/]127.0.0.1
 [/s3she5k7sm.com/]127.0.0.1
-[/s4.mzstatic.com/]127.0.0.1
 [/s4g5.com/]127.0.0.1
 [/s4t325g.com/]127.0.0.1
 [/s4yd.com/]127.0.0.1
-[/s5.mzstatic.com/]127.0.0.1
 [/s575.com/]127.0.0.1
 [/s57o79552f.com/]127.0.0.1
 [/s5ex.com/]127.0.0.1
@@ -80850,8 +80825,6 @@
 [/sdzx.net/]127.0.0.1
 [/sdzydfy.com/]127.0.0.1
 [/sdzzdzkj.com/]127.0.0.1
-[/se-edge.itunes.apple.com/]127.0.0.1
-[/se2.itunes.apple.com/]127.0.0.1
 [/sea-group.org/]127.0.0.1
 [/sea-gullmall.com/]127.0.0.1
 [/seaarea.com/]127.0.0.1
@@ -80866,6 +80839,8 @@
 [/seagullwatches.com/]127.0.0.1
 [/seahisun.com/]127.0.0.1
 [/seaide.com/]127.0.0.1
+[/seal.alphassl.com/]127.0.0.1
+[/seal.globalsign.com/]127.0.0.1
 [/sealaly.net/]127.0.0.1
 [/sealand100.com/]127.0.0.1
 [/sealandtableware.com/]127.0.0.1
@@ -80873,13 +80848,14 @@
 [/sealimg.com/]127.0.0.1
 [/sealion360.com/]127.0.0.1
 [/sealos.run/]127.0.0.1
+[/sealsuite.com/]127.0.0.1
+[/sealsuite.net/]127.0.0.1
 [/sealyun.com/]127.0.0.1
 [/seamaty.com/]127.0.0.1
 [/seaning.com/]127.0.0.1
 [/seanya.com/]127.0.0.1
 [/seanyxie.com/]127.0.0.1
 [/seapsoft.com/]127.0.0.1
-[/search.itunes.apple.com/]127.0.0.1
 [/search616.com/]127.0.0.1
 [/searchpstatp.com/]127.0.0.1
 [/searchstatic.com/]127.0.0.1
@@ -80942,6 +80918,11 @@
 [/secure-chasle029.wiki/]127.0.0.1
 [/secure-chasle039.wiki/]127.0.0.1
 [/secure-chasle049.ink/]127.0.0.1
+[/secure.alphassl.com/]127.0.0.1
+[/secure.globalsign.com/]127.0.0.1
+[/secure.staging.alphassl.com/]127.0.0.1
+[/secure.staging.globalsign.com/]127.0.0.1
+[/secure2.alphassl.com/]127.0.0.1
 [/secureqin.net/]127.0.0.1
 [/securitycn.net/]127.0.0.1
 [/securityeb.com/]127.0.0.1
@@ -81207,7 +81188,6 @@
 [/seyoo.net/]127.0.0.1
 [/seyuma-cn.com/]127.0.0.1
 [/sf-airlines.com/]127.0.0.1
-[/sf-api-token-service.itunes.apple.com/]127.0.0.1
 [/sf-auto.com/]127.0.0.1
 [/sf-bearing.com/]127.0.0.1
 [/sf-bsd.com/]127.0.0.1
@@ -81429,9 +81409,7 @@
 [/sh-pet.com/]127.0.0.1
 [/sh-playmax.com/]127.0.0.1
 [/sh-pn.com/]127.0.0.1
-[/sh-pod1-smp-device.apple.com/]127.0.0.1
 [/sh-pod2-smp-device.apple.com/]127.0.0.1
-[/sh-pod3-smp-device.apple.com/]127.0.0.1
 [/sh-pp.com/]127.0.0.1
 [/sh-printing.com/]127.0.0.1
 [/sh-prosperity.com/]127.0.0.1
@@ -81959,6 +81937,7 @@
 [/shclkj.com/]127.0.0.1
 [/shcmer.com/]127.0.0.1
 [/shcmhr.com/]127.0.0.1
+[/shcmnet.com/]127.0.0.1
 [/shcngz.com/]127.0.0.1
 [/shcsinfo.com/]127.0.0.1
 [/shcstheatre.com/]127.0.0.1
@@ -82042,7 +82021,6 @@
 [/sheketiandi.com/]127.0.0.1
 [/shekou.com/]127.0.0.1
 [/shelive.net/]127.0.0.1
-[/shell.cdn.office.net/]127.0.0.1
 [/shellpub.com/]127.0.0.1
 [/shellsec.com/]127.0.0.1
 [/shelter-china.com/]127.0.0.1
@@ -82679,6 +82657,7 @@
 [/shiyutianqi.com/]127.0.0.1
 [/shizhanxia.com/]127.0.0.1
 [/shizhuang-inc.com/]127.0.0.1
+[/shizhuang-inc.net/]127.0.0.1
 [/shizhuolin.com/]127.0.0.1
 [/shizhuonet.com/]127.0.0.1
 [/shjakfyy.com/]127.0.0.1
@@ -82821,6 +82800,7 @@
 [/shonfer.com/]127.0.0.1
 [/shootmedia.net/]127.0.0.1
 [/shop-isv.com/]127.0.0.1
+[/shop.globalsign.com/]127.0.0.1
 [/shop2cn.com/]127.0.0.1
 [/shopbackdrop.com/]127.0.0.1
 [/shopchaoren.com/]127.0.0.1
@@ -84342,6 +84322,7 @@
 [/skktec.com/]127.0.0.1
 [/skl.net/]127.0.0.1
 [/skland.com/]127.0.0.1
+[/skland.net/]127.0.0.1
 [/skldoor.com/]127.0.0.1
 [/sklinux.com/]127.0.0.1
 [/skmgc.com/]127.0.0.1
@@ -85350,12 +85331,12 @@
 [/sozhen.com/]127.0.0.1
 [/sozyb.com/]127.0.0.1
 [/sp.cc/]127.0.0.1
-[/sp.itunes.apple.com/]127.0.0.1
 [/sp168.com/]127.0.0.1
 [/sp588.cc/]127.0.0.1
 [/sp588.net/]127.0.0.1
 [/sp888.net/]127.0.0.1
 [/sp910.com/]127.0.0.1
+[/space-pek4.welink.web03.huawei.akadns99.net/]127.0.0.1
 [/space1688.com/]127.0.0.1
 [/spacechina.com/]127.0.0.1
 [/spaceestar.com/]127.0.0.1
@@ -85426,7 +85407,6 @@
 [/speedws.com/]127.0.0.1
 [/speedws.info/]127.0.0.1
 [/speedws.org/]127.0.0.1
-[/speedysub.music.apple.com/]127.0.0.1
 [/speedzonerc.com/]127.0.0.1
 [/speiyou.com/]127.0.0.1
 [/sperogenix.com/]127.0.0.1
@@ -85625,7 +85605,6 @@
 [/srzxjt.com/]127.0.0.1
 [/ss-ceo.com/]127.0.0.1
 [/ss-smartech.com/]127.0.0.1
-[/ss.bjmu.edu.cn/]127.0.0.1
 [/ss03.net/]127.0.0.1
 [/ss2007.com/]127.0.0.1
 [/ss246.com/]127.0.0.1
@@ -85671,6 +85650,7 @@
 [/ssia.cc/]127.0.0.1
 [/ssidc.net/]127.0.0.1
 [/ssidc.org/]127.0.0.1
+[/ssif1.globalsign.com/]127.0.0.1
 [/ssine.cc/]127.0.0.1
 [/ssine.ink/]127.0.0.1
 [/ssipex.com/]127.0.0.1
@@ -85769,7 +85749,6 @@
 [/st-fg.com/]127.0.0.1
 [/st-jzx.com/]127.0.0.1
 [/st-recovery.com/]127.0.0.1
-[/st.dl.pinyuncloud.com/]127.0.0.1
 [/st001.com/]127.0.0.1
 [/st12121.net/]127.0.0.1
 [/st123.com/]127.0.0.1
@@ -85880,7 +85859,6 @@
 [/static.cdnetworks.com/]127.0.0.1
 [/static.eprintsw.com/]127.0.0.1
 [/static.gc.apple.com/]127.0.0.1
-[/static.tripcdn.com/]127.0.0.1
 [/static163.net/]127.0.0.1
 [/staticaa.com/]127.0.0.1
 [/staticdn.net/]127.0.0.1
@@ -85890,8 +85868,8 @@
 [/statickksmg.com/]127.0.0.1
 [/staticmeow.com/]127.0.0.1
 [/statics.cc/]127.0.0.1
-[/statics.teams.cdn.office.net/]127.0.0.1
 [/staticsdd.com/]127.0.0.1
+[/staticsim.com/]127.0.0.1
 [/staticsoe.com/]127.0.0.1
 [/staticsoem.com/]127.0.0.1
 [/staticswin.com/]127.0.0.1
@@ -85964,6 +85942,7 @@
 [/stereorise.com/]127.0.0.1
 [/steriguardmed.com/]127.0.0.1
 [/stfile.com/]127.0.0.1
+[/stg-certified-timestamp.globalsign.com/]127.0.0.1
 [/stg8.com/]127.0.0.1
 [/stgiantfilms.com/]127.0.0.1
 [/sthforme.com/]127.0.0.1
@@ -86009,7 +85988,6 @@
 [/stonexp.com/]127.0.0.1
 [/stor-age.com/]127.0.0.1
 [/stor-helper.com/]127.0.0.1
-[/storage.moegirl.org.cn/]127.0.0.1
 [/storcezon.com/]127.0.0.1
 [/store.apple.com/]127.0.0.1
 [/store.apple.com.edgekey.net/]127.0.0.1
@@ -86058,7 +86036,6 @@
 [/streamax.com/]127.0.0.1
 [/streamaxtech.com/]127.0.0.1
 [/streamcomputing.com/]127.0.0.1
-[/streamingaudio.itunes.apple.com/]127.0.0.1
 [/streamipcf.akamaized.net/]127.0.0.1
 [/streamlake.com/]127.0.0.1
 [/streamlakeapi.com/]127.0.0.1
@@ -86088,7 +86065,6 @@
 [/studioartiz.com/]127.0.0.1
 [/studstu.com/]127.0.0.1
 [/study-cloud.com/]127.0.0.1
-[/study.163.com/]127.0.0.1
 [/study163.com/]127.0.0.1
 [/studyems.com/]127.0.0.1
 [/studyez.com/]127.0.0.1
@@ -86127,7 +86103,6 @@
 [/stzzx.com/]127.0.0.1
 [/su-jiao.com/]127.0.0.1
 [/su-long.com/]127.0.0.1
-[/su.itunes.apple.com/]127.0.0.1
 [/suaee.com/]127.0.0.1
 [/suan5.com/]127.0.0.1
 [/suanbanyun.com/]127.0.0.1
@@ -86629,6 +86604,7 @@
 [/support-china.apple-support.akadns.net/]127.0.0.1
 [/support-cn.samsung.com/]127.0.0.1
 [/support.apple.com/]127.0.0.1
+[/support.globalsign.com/]127.0.0.1
 [/supreme-oe.com/]127.0.0.1
 [/supsion.com/]127.0.0.1
 [/supwisdom.com/]127.0.0.1
@@ -87207,8 +87183,11 @@
 [/syn-tron.com/]127.0.0.1
 [/syn029.com/]127.0.0.1
 [/synacast.com/]127.0.0.1
+[/synapse-x-assets-staging.razerzone.com/]127.0.0.1
+[/synapse-x-assets.razerzone.com/]127.0.0.1
+[/synapse3ui-common-staging.razerzone.com/]127.0.0.1
+[/synapse3ui-common.razerzone.com/]127.0.0.1
 [/synball.com/]127.0.0.1
-[/sync.itunes.apple.com/]127.0.0.1
 [/syncedoffplanet.com/]127.0.0.1
 [/syncozymes.com/]127.0.0.1
 [/syngars.com/]127.0.0.1
@@ -88256,6 +88235,7 @@
 [/taaas.org/]127.0.0.1
 [/taagoo.com/]127.0.0.1
 [/tabalt.net/]127.0.0.1
+[/tabbit.com/]127.0.0.1
 [/tabbitbrowser.com/]127.0.0.1
 [/tableauxmly.com/]127.0.0.1
 [/tabuzhe.com/]127.0.0.1
@@ -88714,6 +88694,7 @@
 [/tapdb.com/]127.0.0.1
 [/tapdb.net/]127.0.0.1
 [/tapimg.com/]127.0.0.1
+[/tapimg.net/]127.0.0.1
 [/tapjoytech.com/]127.0.0.1
 [/tapnow.art/]127.0.0.1
 [/tapnow.media/]127.0.0.1
@@ -89431,6 +89412,7 @@
 [/tencentmeeting.com/]127.0.0.1
 [/tencentmfa.com/]127.0.0.1
 [/tencentmind.com/]127.0.0.1
+[/tencentmiying.com/]127.0.0.1
 [/tencentmovie.com/]127.0.0.1
 [/tencentmusic.com/]127.0.0.1
 [/tencentoa.com/]127.0.0.1
@@ -89554,6 +89536,7 @@
 [/tenorshare.tw/]127.0.0.1
 [/tenovatech.com/]127.0.0.1
 [/tenpay.com/]127.0.0.1
+[/tenpayglobal.com/]127.0.0.1
 [/tenqent.com/]127.0.0.1
 [/tenrays.com/]127.0.0.1
 [/tensafe.com/]127.0.0.1
@@ -89620,6 +89603,7 @@
 [/testict.com/]127.0.0.1
 [/testin.im/]127.0.0.1
 [/testinsight.net/]127.0.0.1
+[/testjp.globalsign.com/]127.0.0.1
 [/testlrq.com/]127.0.0.1
 [/testmrrvendor.com/]127.0.0.1
 [/testroad.org/]127.0.0.1
@@ -89656,7 +89640,6 @@
 [/tezhongzhuangbei.com/]127.0.0.1
 [/tezign.com/]127.0.0.1
 [/tf-bm.com/]127.0.0.1
-[/tf-feedback.itunes.apple.com/]127.0.0.1
 [/tf.wiki/]127.0.0.1
 [/tf56.com/]127.0.0.1
 [/tfauto.net/]127.0.0.1
@@ -90221,6 +90204,7 @@
 [/tiaoyue.xyz/]127.0.0.1
 [/tiaozaoj.com/]127.0.0.1
 [/tiaozhanbei.net/]127.0.0.1
+[/tiapi.net/]127.0.0.1
 [/tiatiatoutiao.com/]127.0.0.1
 [/tibaitong.com/]127.0.0.1
 [/tibet3.com/]127.0.0.1
@@ -90338,7 +90322,6 @@
 [/timbrd.com/]127.0.0.1
 [/time-weekly.com/]127.0.0.1
 [/time-year.com/]127.0.0.1
-[/time.amazonaws.cn/]127.0.0.1
 [/time.izatcloud.net/]127.0.0.1
 [/time.xtracloud.net/]127.0.0.1
 [/time163.com/]127.0.0.1
@@ -90506,8 +90489,6 @@
 [/tj-kingdee.com/]127.0.0.1
 [/tj-model.com/]127.0.0.1
 [/tj-pod1-smp-device.apple.com/]127.0.0.1
-[/tj-pod2-smp-device.apple.com/]127.0.0.1
-[/tj-pod3-smp-device.apple.com/]127.0.0.1
 [/tj-un.com/]127.0.0.1
 [/tj0573.com/]127.0.0.1
 [/tj1-miui-bn-stage01.kscn/]127.0.0.1
@@ -92791,14 +92772,12 @@
 [/ublese.com/]127.0.0.1
 [/ubmconlinereg.com/]127.0.0.1
 [/ubmsinoexpo.com/]127.0.0.1
-[/ubnt.com/]127.0.0.1
 [/uboat100.com/]127.0.0.1
 [/uborn.net/]127.0.0.1
 [/uboxol.com/]127.0.0.1
 [/uboxs.com/]127.0.0.1
 [/ubs001.com/]127.0.0.1
 [/ubssdic.com/]127.0.0.1
-[/ubt.tripcdn.com/]127.0.0.1
 [/ubtrobot.com/]127.0.0.1
 [/ubuant.com/]127.0.0.1
 [/ubuntukylin.com/]127.0.0.1
@@ -93087,6 +93066,7 @@
 [/ukvisacenterd.com/]127.0.0.1
 [/ulab360.com/]127.0.0.1
 [/ulamps.com/]127.0.0.1
+[/ulanzistudio.com/]127.0.0.1
 [/ulanzou.com/]127.0.0.1
 [/ulapia.com/]127.0.0.1
 [/ule.com/]127.0.0.1
@@ -93299,7 +93279,6 @@
 [/unitweld.com/]127.0.0.1
 [/unitymanual.com/]127.0.0.1
 [/univ-bio.com/]127.0.0.1
-[/universal-activity-service.itunes.apple.com/]127.0.0.1
 [/university-hr.com/]127.0.0.1
 [/uniview.com/]127.0.0.1
 [/univista-isg.com/]127.0.0.1
@@ -93424,7 +93403,6 @@
 [/upos-bstar1-mirrorakam.akamaized.net/]127.0.0.1
 [/upos-hz-mirrorakam.akamaized.net/]127.0.0.1
 [/upowerchain.com/]127.0.0.1
-[/upp.itunes.apple.com/]127.0.0.1
 [/uppershop.hk/]127.0.0.1
 [/upppt.com/]127.0.0.1
 [/upqzfile.com/]127.0.0.1
@@ -93944,6 +93922,7 @@
 [/vclbrokers.com/]127.0.0.1
 [/vcled.com/]127.0.0.1
 [/vcloud-byte.com/]127.0.0.1
+[/vcloudapi.com/]127.0.0.1
 [/vcloudgtm.com/]127.0.0.1
 [/vcloudgtm.net/]127.0.0.1
 [/vcloudlive.com/]127.0.0.1
@@ -93995,6 +93974,7 @@
 [/ve70.com/]127.0.0.1
 [/vearne.cc/]127.0.0.1
 [/vebaike.com/]127.0.0.1
+[/vecdnlb.com/]127.0.0.1
 [/vecentek.com/]127.0.0.1
 [/veckinc.com/]127.0.0.1
 [/veclightyear.com/]127.0.0.1
@@ -94041,6 +94021,7 @@
 [/velouras.shop/]127.0.0.1
 [/vemarsdev.com/]127.0.0.1
 [/vemarsstatic.com/]127.0.0.1
+[/vemarsweb.com/]127.0.0.1
 [/vemic.com/]127.0.0.1
 [/vemte.com/]127.0.0.1
 [/vemvm.com/]127.0.0.1
@@ -94647,6 +94628,7 @@
 [/volceapplog.com/]127.0.0.1
 [/volcecr.com/]127.0.0.1
 [/volcecw.com/]127.0.0.1
+[/volcenginapi.com/]127.0.0.1
 [/volcengine-api-test.com/]127.0.0.1
 [/volcengine-api.com/]127.0.0.1
 [/volcengine-dns.com/]127.0.0.1
@@ -94654,6 +94636,7 @@
 [/volcengine.com/]127.0.0.1
 [/volcengine.net/]127.0.0.1
 [/volcenginealb.com/]127.0.0.1
+[/volcengineapi-test.com/]127.0.0.1
 [/volcengineapi.com/]127.0.0.1
 [/volcenginedns.com/]127.0.0.1
 [/volcenginedns.net/]127.0.0.1
@@ -94871,6 +94854,7 @@
 [/vsaol.com/]127.0.0.1
 [/vsbclub.com/]127.0.0.1
 [/vsbuys.com/]127.0.0.1
+[/vscenevideo.com/]127.0.0.1
 [/vscode.download.prss.microsoft.com/]127.0.0.1
 [/vscops.com/]127.0.0.1
 [/vsean.net/]127.0.0.1
@@ -95905,7 +95889,6 @@
 [/webpower.asia/]127.0.0.1
 [/webpowerchina.com/]127.0.0.1
 [/webqxs.com/]127.0.0.1
-[/webresource.tripcdn.com/]127.0.0.1
 [/webrtc.win/]127.0.0.1
 [/websbook.com/]127.0.0.1
 [/websec1.com/]127.0.0.1
@@ -96733,7 +96716,6 @@
 [/wfswjt.com/]127.0.0.1
 [/wfsydzxyy.com/]127.0.0.1
 [/wfsyzx.net/]127.0.0.1
-[/wftihvn.xyz/]127.0.0.1
 [/wfuyu.com/]127.0.0.1
 [/wfwzg.xyz/]127.0.0.1
 [/wfy.pub/]127.0.0.1
@@ -97688,6 +97670,7 @@
 [/wlnjsb.com/]127.0.0.1
 [/wlnmp.com/]127.0.0.1
 [/wlnnosu.xyz/]127.0.0.1
+[/wlog.kuaishou.com/]127.0.0.1
 [/wlol.com/]127.0.0.1
 [/wlphp.com/]127.0.0.1
 [/wlplove.com/]127.0.0.1
@@ -97761,7 +97744,6 @@
 [/wmqzyyy.com/]127.0.0.1
 [/wmrjkf.com/]127.0.0.1
 [/wms100.com/]127.0.0.1
-[/wmsjsteam.com/]127.0.0.1
 [/wmsjyun.com/]127.0.0.1
 [/wmslz.com/]127.0.0.1
 [/wmsub.com/]127.0.0.1
@@ -97959,6 +97941,7 @@
 [/womeifilm.com/]127.0.0.1
 [/womeimenye.com/]127.0.0.1
 [/women-heart.com/]127.0.0.1
+[/womendedw.com/]127.0.0.1
 [/womenofchina.com/]127.0.0.1
 [/wonadea.com/]127.0.0.1
 [/wonder-link.net/]127.0.0.1
@@ -98159,6 +98142,7 @@
 [/wp-china-yes.net/]127.0.0.1
 [/wp-hz.com/]127.0.0.1
 [/wpan123.com/]127.0.0.1
+[/wpassets-gamma.com/]127.0.0.1
 [/wpbattery.com/]127.0.0.1
 [/wpc.124ce.sigmacdn.net/]127.0.0.1
 [/wpcio.com/]127.0.0.1
@@ -98798,17 +98782,19 @@
 [/www-google-analytics.l.google.com/]127.0.0.1
 [/www-googletagmanager.l.google.com/]127.0.0.1
 [/www-jabuank-co-jp.net/]127.0.0.1
+[/www.alphassl.com/]127.0.0.1
 [/www.apple.com/]127.0.0.1
 [/www.apple.com.edgekey.net.globalredir.akadns.net/]127.0.0.1
 [/www.cbsnews.com/]127.0.0.1
 [/www.cdnetworks.com/]127.0.0.1
 [/www.cg/]127.0.0.1
 [/www.com.my/]127.0.0.1
+[/www.dell-brand.com/]127.0.0.1
 [/www.destinationurl.com/]127.0.0.1
 [/www.djivideos.com/]127.0.0.1
-[/www.entrust.cn/]127.0.0.1
 [/www.epsonconnect.com/]127.0.0.1
 [/www.filmon.com/]127.0.0.1
+[/www.globalsign.com/]127.0.0.1
 [/www.gov.mo/]127.0.0.1
 [/www.gstatic.com/]127.0.0.1
 [/www.htc.com/]127.0.0.1
@@ -98820,7 +98806,6 @@
 [/www.redhat.com/]127.0.0.1
 [/www.soundvideostar.com/]127.0.0.1
 [/www.st.com/]127.0.0.1
-[/www.support.apple.com/]127.0.0.1
 [/www.szmgiptv.com/]127.0.0.1
 [/www.vive.com/]127.0.0.1
 [/www.yxssp.com/]127.0.0.1
@@ -99976,6 +99961,7 @@
 [/xhslink.com/]127.0.0.1
 [/xhslw.com/]127.0.0.1
 [/xhsmlt.com/]127.0.0.1
+[/xhsrcdn.com/]127.0.0.1
 [/xhsrmyy.com/]127.0.0.1
 [/xhsxmt.com/]127.0.0.1
 [/xhsyqx.com/]127.0.0.1
@@ -100119,6 +100105,7 @@
 [/xiangqu.com/]127.0.0.1
 [/xiangrikui.com/]127.0.0.1
 [/xiangrikuijianzhan.com/]127.0.0.1
+[/xiangrikuisite.com/]127.0.0.1
 [/xiangruichina.com/]127.0.0.1
 [/xiangruizulin.com/]127.0.0.1
 [/xiangshang360.com/]127.0.0.1
@@ -100620,6 +100607,7 @@
 [/xiaowm.com/]127.0.0.1
 [/xiaowuwl.com/]127.0.0.1
 [/xiaoxia.vip/]127.0.0.1
+[/xiaoxiaapi.com/]127.0.0.1
 [/xiaoxiang.club/]127.0.0.1
 [/xiaoxiangbz.com/]127.0.0.1
 [/xiaoxianggong.com/]127.0.0.1
@@ -103234,7 +103222,6 @@
 [/xz-juming.com/]127.0.0.1
 [/xz-soft.com/]127.0.0.1
 [/xz.com/]127.0.0.1
-[/xz.pphimalayanrt.com/]127.0.0.1
 [/xz325.com/]127.0.0.1
 [/xz3733.com/]127.0.0.1
 [/xz6.com/]127.0.0.1
@@ -104139,6 +104126,7 @@
 [/ydr.me/]127.0.0.1
 [/ydsaso.com/]127.0.0.1
 [/ydscan.net/]127.0.0.1
+[/ydshengxue.com/]127.0.0.1
 [/ydsjpt.com/]127.0.0.1
 [/ydsrmyy.com/]127.0.0.1
 [/ydstatic.com/]127.0.0.1
@@ -106196,6 +106184,7 @@
 [/youcloud.com/]127.0.0.1
 [/youdajx.com/]127.0.0.1
 [/youdao.com/]127.0.0.1
+[/youdaoads.com/]127.0.0.1
 [/youdaocaifu.com/]127.0.0.1
 [/youdaochem.com/]127.0.0.1
 [/youdas.com/]127.0.0.1
@@ -106256,7 +106245,6 @@
 [/youhuohao.com/]127.0.0.1
 [/youhutong.com/]127.0.0.1
 [/youideal.net/]127.0.0.1
-[/youimg1.tripcdn.com/]127.0.0.1
 [/youinsh.com/]127.0.0.1
 [/youj.com/]127.0.0.1
 [/youjiajk.com/]127.0.0.1
@@ -106289,6 +106277,7 @@
 [/youku.org/]127.0.0.1
 [/youkua.net/]127.0.0.1
 [/youkud.com/]127.0.0.1
+[/youkuhonor.com/]127.0.0.1
 [/youkuimg.icu/]127.0.0.1
 [/youkupic.com/]127.0.0.1
 [/youkuyouku.pro/]127.0.0.1
@@ -106655,6 +106644,7 @@
 [/yqbdt.com/]127.0.0.1
 [/yqbimg.com/]127.0.0.1
 [/yqbimg.net/]127.0.0.1
+[/yqbmall.com/]127.0.0.1
 [/yqchjd.com/]127.0.0.1
 [/yqcn.com/]127.0.0.1
 [/yqcymj.com/]127.0.0.1
@@ -110917,6 +110907,7 @@
 [/zijieapi.net/]127.0.0.1
 [/zijiecdn.com/]127.0.0.1
 [/zijiecdn.net/]127.0.0.1
+[/zijiedj.com/]127.0.0.1
 [/zijieimg.com/]127.0.0.1
 [/zijieimg.net/]127.0.0.1
 [/zijietiaodong.com/]127.0.0.1
@@ -112436,6 +112427,7 @@
 [/ztmao.com/]127.0.0.1
 [/ztmvip.com/]127.0.0.1
 [/ztn.com/]127.0.0.1
+[/ztna-dingtalk.com/]127.0.0.1
 [/ztnews.net/]127.0.0.1
 [/ztno.com/]127.0.0.1
 [/ztnwork.com/]127.0.0.1

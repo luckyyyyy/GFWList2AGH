@@ -15841,6 +15841,7 @@
 [/bingganqy.com/]127.0.0.1
 [/binggo.com/]127.0.0.1
 [/binghelengmei.com/]127.0.0.1
+[/bingimg.xyz/]127.0.0.1
 [/bingjo.com/]127.0.0.1
 [/binglai.net/]127.0.0.1
 [/binglanggu.com/]127.0.0.1
@@ -28249,6 +28250,7 @@
 [/debaochina.com/]127.0.0.1
 [/deben.me/]127.0.0.1
 [/debian-cdn.org/]127.0.0.1
+[/debug.group/]127.0.0.1
 [/debug.moe/]127.0.0.1
 [/debugdump.com/]127.0.0.1
 [/debugo.com/]127.0.0.1
@@ -32211,7 +32213,6 @@
 [/egoint.com/]127.0.0.1
 [/egongzheng.com/]127.0.0.1
 [/egonlin.com/]127.0.0.1
-[/egooad.com/]127.0.0.1
 [/egood995.com/]127.0.0.1
 [/egoonet.com/]127.0.0.1
 [/egotops.com/]127.0.0.1
@@ -39132,7 +39133,6 @@
 [/gocea.net/]127.0.0.1
 [/goclee.com/]127.0.0.1
 [/gocn.vip/]127.0.0.1
-[/gocye.com/]127.0.0.1
 [/godaily.org/]127.0.0.1
 [/godasai.com/]127.0.0.1
 [/godbiao.com/]127.0.0.1
@@ -47358,6 +47358,7 @@
 [/houqinbao.com/]127.0.0.1
 [/houqun.net/]127.0.0.1
 [/houquner.com/]127.0.0.1
+[/hourenlx.com/]127.0.0.1
 [/hourui-arch.net/]127.0.0.1
 [/house086.com/]127.0.0.1
 [/house178.com/]127.0.0.1
@@ -75678,6 +75679,7 @@
 [/qijiapay.com/]127.0.0.1
 [/qijiayoudao.net/]127.0.0.1
 [/qijilvxing.com/]127.0.0.1
+[/qijing.net/]127.0.0.1
 [/qijishow.com/]127.0.0.1
 [/qijishu.com/]127.0.0.1
 [/qijiyun.vip/]127.0.0.1
@@ -76425,7 +76427,6 @@
 [/qq190.com/]127.0.0.1
 [/qq190.net/]127.0.0.1
 [/qq260.com/]127.0.0.1
-[/qq2tdd0xx.com/]127.0.0.1
 [/qq3366.net/]127.0.0.1
 [/qq3xkm64kavh.com/]127.0.0.1
 [/qq499.com/]127.0.0.1
@@ -97224,7 +97225,6 @@
 [/wifenxiao.com/]127.0.0.1
 [/wifi.com/]127.0.0.1
 [/wifi188.com/]127.0.0.1
-[/wifi33.com/]127.0.0.1
 [/wifi6667.com/]127.0.0.1
 [/wifi8.com/]127.0.0.1
 [/wifiapi.net/]127.0.0.1
@@ -99613,6 +99613,7 @@
 [/xcxwo.com/]127.0.0.1
 [/xcxymw.com/]127.0.0.1
 [/xcxzww.com/]127.0.0.1
+[/xcyaigc.com/]127.0.0.1
 [/xcyg.net/]127.0.0.1
 [/xcz.im/]127.0.0.1
 [/xczhmzb.com/]127.0.0.1
@@ -108051,7 +108052,6 @@
 [/yxtvg.com/]127.0.0.1
 [/yxuankeji.com/]127.0.0.1
 [/yxun.net/]127.0.0.1
-[/yxwg21lyyn.com/]127.0.0.1
 [/yxwh5.com/]127.0.0.1
 [/yxwic.com/]127.0.0.1
 [/yxwsgame.com/]127.0.0.1

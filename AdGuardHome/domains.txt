@@ -11734,6 +11734,10 @@
 [/allrace.com/]127.0.0.1
 [/allred.vip/]127.0.0.1
 [/allsafeip.com/]127.0.0.1
+[/allsaints.group/]127.0.0.1
+[/allsaints.site/]127.0.0.1
+[/allsaints.tv/]127.0.0.1
+[/allsaintsm.com/]127.0.0.1
 [/allsaintsmusic.com/]127.0.0.1
 [/allschool.com/]127.0.0.1
 [/allschoolcdn.com/]127.0.0.1
@@ -13059,6 +13063,9 @@
 [/aso114.com/]127.0.0.1
 [/aso120.com/]127.0.0.1
 [/asoasm.com/]127.0.0.1
+[/asofme.com/]127.0.0.1
+[/asofone.com/]127.0.0.1
+[/asofone.xyz/]127.0.0.1
 [/asosde.com/]127.0.0.1
 [/asosoaiid.com/]127.0.0.1
 [/asp168.com/]127.0.0.1
@@ -14012,6 +14019,7 @@
 [/baiduxiaodai.com/]127.0.0.1
 [/baiduxiaoshuo.com/]127.0.0.1
 [/baiduyangguang.org/]127.0.0.1
+[/baiduyijian.com/]127.0.0.1
 [/baiduyun.com/]127.0.0.1
 [/baiduyun.wiki/]127.0.0.1
 [/baiduyuncdn.com/]127.0.0.1
@@ -19623,6 +19631,7 @@
 [/cddscj.com/]127.0.0.1
 [/cddsgk.com/]127.0.0.1
 [/cddwlkj.com/]127.0.0.1
+[/cddyjy.com/]127.0.0.1
 [/cdea4d2cb10261.beer/]127.0.0.1
 [/cdeaa.com/]127.0.0.1
 [/cded23c0b11011.beer/]127.0.0.1
@@ -20398,6 +20407,7 @@
 [/cgris.net/]127.0.0.1
 [/cgrpark.com/]127.0.0.1
 [/cgrzzl.com/]127.0.0.1
+[/cgsan.com/]127.0.0.1
 [/cgsec.com/]127.0.0.1
 [/cgsfusion.com/]127.0.0.1
 [/cgsoft.net/]127.0.0.1
@@ -27053,6 +27063,7 @@
 [/cys.world/]127.0.0.1
 [/cysq.com/]127.0.0.1
 [/cystool.com/]127.0.0.1
+[/cysuo.com/]127.0.0.1
 [/cyswkj.com/]127.0.0.1
 [/cyswxa.com/]127.0.0.1
 [/cysy-cn.com/]127.0.0.1
@@ -30397,6 +30408,7 @@
 [/doubanio.com/]127.0.0.1
 [/doubao-dev.com/]127.0.0.1
 [/doubao.com/]127.0.0.1
+[/doubao.link/]127.0.0.1
 [/doubaoapps.com/]127.0.0.1
 [/doubaocdn.com/]127.0.0.1
 [/doubaozhidao.com/]127.0.0.1
@@ -58536,6 +58548,7 @@
 [/kdclub.net/]127.0.0.1
 [/kdcnu.com/]127.0.0.1
 [/kdf.ink/]127.0.0.1
+[/kdgalaxy.com/]127.0.0.1
 [/kdgcsoft.com/]127.0.0.1
 [/kdhaf.com/]127.0.0.1
 [/kdhj-edu.net/]127.0.0.1
@@ -75840,6 +75853,7 @@
 [/qianwanku.com/]127.0.0.1
 [/qianwen.com/]127.0.0.1
 [/qianwenai.com/]127.0.0.1
+[/qianwenaiapi.com/]127.0.0.1
 [/qianxiangbank.com/]127.0.0.1
 [/qianxibj.net/]127.0.0.1
 [/qianximiye.com/]127.0.0.1
@@ -89766,6 +89780,7 @@
 [/tencentcloudipv6.com/]127.0.0.1
 [/tencentcloudlab.com/]127.0.0.1
 [/tencentcloudlive.com/]127.0.0.1
+[/tencentcloudmaas.com/]127.0.0.1
 [/tencentcloudmarket.com/]127.0.0.1
 [/tencentcloudmq.com/]127.0.0.1
 [/tencentcloudns.com/]127.0.0.1
